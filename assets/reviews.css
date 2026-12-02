@@ -15,7 +15,7 @@
   gap: 10px;
   padding: 10px 22px;
   border-radius: 999px;
-  background: #15B5B0;
+  background: #1F2B2D;
   font-weight: 600;
   font-size: 18px;
   color: #fff;
@@ -102,7 +102,7 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: #15B5B0;
+  background: #1F2B2D;
   color: #fff;
   font-weight: 600;
   font-size: 18px;
@@ -169,7 +169,7 @@ a.rv-name:hover { text-decoration: underline; }
 .reviews-photo .rv { color: #fff; }
 .reviews-photo .rv-based { color: rgba(255, 255, 255, 0.82); }
 .reviews-photo .rv-empty, .reviews-photo .rv-empty a { color: #fff; }
-.reviews-photo .rv-arrow { background: #15B5B0; color: #fff; }
+.reviews-photo .rv-arrow { background: #1F2B2D; color: #fff; }
 .reviews-photo .rv-dots button::before { background: rgba(255, 255, 255, 0.35); }
 .reviews-photo .rv-dots button[aria-current="true"]::before { background: #fff; }
 .reviews-photo .rv-card[data-pos="left"],
@@ -177,7 +177,7 @@ a.rv-name:hover { text-decoration: underline; }
 
 /* Grid layout on a white background with black accents (home page). */
 .rv--grid { color: #111; }
-.rv--grid .rv-badge { background: #15B5B0; color: #fff; }
+.rv--grid .rv-badge { background: #1F2B2D; color: #fff; }
 .rv--grid .rv-stars { color: #FBBC04; }
 .rv--grid .rv-based { color: #555; }
 .rv--grid .rv-viewport { overflow: visible; padding: 0; }
