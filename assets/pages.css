@@ -109,7 +109,7 @@ main li + li { margin-top: 6px; }
 
 .cta {
   background: #15B5B0;
-  color: #0E3A3E;
+  color: #fff;
   text-align: center;
   padding: clamp(56px, 7vw, 96px) 24px;
 }
@@ -136,7 +136,7 @@ main li + li { margin-top: 6px; }
   text-decoration: none;
 }
 .cta .button:hover, .cta .button:focus-visible { background: #0F3A3E; }
-.cta .text-us { display: block; margin-top: 16px; font-weight: 600; color: #0E3A3E; }
+.cta .text-us { display: block; margin-top: 16px; font-weight: 600; color: #fff; }
 
 .site-footer {
   background: var(--aroo-teal);
@@ -473,13 +473,13 @@ body.cream { background: var(--aroo-cream); }
 .town .town-meta { margin-top: 10px; font-size: 14px; color: #4A6B6E; }
 
 /* Cyan teal CTA band (pricing page) */
-.cta--cyan { background: #15B5B0; color: #0E3A3E; }
-.cta--cyan .text-us { color: #0E3A3E; }
+.cta--cyan { background: #15B5B0; color: #fff; }
+.cta--cyan .text-us { color: #fff; }
 
 /* Community: resources + dogs on cyan teal */
 .resources, .dogs { background: #15B5B0; }
-.resources h2, .dogs h2, .resources .resources-sub, .dogs .resources-sub, .dog-grid span { color: #0E3A3E; }
-.resources-note { color: #0E3A3E; }
+.resources h2, .dogs h2, .resources .resources-sub, .dogs .resources-sub, .dog-grid span { color: #fff; }
+.resources-note { color: rgba(255, 255, 255, 0.9); }
 .resource-list a { box-shadow: 0 1px 2px rgba(14, 58, 62, 0.12), 0 12px 28px rgba(14, 58, 62, 0.18); }
 .dog-grid img { box-shadow: 0 10px 26px rgba(14, 58, 62, 0.25); }
 
