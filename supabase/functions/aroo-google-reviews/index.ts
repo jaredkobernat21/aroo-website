@@ -100,6 +100,16 @@ const FEATURED: Review[] = [
     published: null,
     url: null,
   },
+  {
+    author: "Jessica Anderson",
+    authorUrl: null,
+    photo: null,
+    text:
+      "Jared is an exceptional worker and I highly recommend him!",
+    when: "",
+    published: null,
+    url: null,
+  },
 ];
 
 let cache: { at: number; data: Payload } | null = null;
