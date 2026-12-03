@@ -1062,15 +1062,15 @@
     /* Desktop: blurred copy fills the width, full photo centered so the whole sign shows. */
     .quote-cta::before { content: ""; position: absolute; inset: -40px; z-index: -2; background: url("assets/contact/quote-bg-640.jpg") 50% 50% / cover no-repeat; filter: blur(26px) brightness(0.55); }
     .quote-cta::after { content: ""; position: absolute; inset: 0; z-index: -1; background: url("assets/contact/quote-bg.jpg") 50% 50% / auto 100% no-repeat; }
-    .quote-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 14px; width: min(100%, 420px); }
+    .quote-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 360px); }
     .quote-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       width: 100%;
-      min-height: 60px;
-      padding: 14px 24px;
+      min-height: 52px;
+      padding: 12px 22px;
       border-radius: 999px;
       font-family: "Archivo", "Arial Black", sans-serif;
       font-weight: 900;
@@ -1083,9 +1083,9 @@
       transition: background 0.15s ease, transform 0.15s ease;
     }
     .quote-btn:hover { transform: translateY(-1px); }
-    .quote-btn--main { background: #1F2B2D; color: #fff; font-size: clamp(20px, 2.2vw, 24px); }
+    .quote-btn--main { background: #1F2B2D; color: #fff; font-size: clamp(18px, 1.9vw, 21px); }
     .quote-btn--main:hover { background: #34474A; }
-    .quote-btn--text { background: #fff; color: #1F2B2D; font-size: clamp(15px, 1.6vw, 18px); }
+    .quote-btn--text { gap: 0.4em; background: #fff; color: #1F2B2D; font-size: clamp(13px, 1.3vw, 15px); letter-spacing: 0.01em; white-space: nowrap; }
     .quote-btn--text span { font-weight: 900; }
     .quote-btn--text b { color: #0F6E7A; }
     .quote-btn--text:hover { background: #E6E9EA; }
@@ -1452,6 +1452,13 @@
     </div>
   </section>
 
+  <section class="contact quote-cta" id="contact" aria-labelledby="contact-title">
+    <h2 class="sr-only" id="contact-title">If your dog poops, we scoop. Get a free quote.</h2>
+    <div class="quote-actions">
+      <a class="quote-btn quote-btn--main" href="#request" data-open-quote>FREE QUOTE</a>
+    </div>
+  </section>
+
 
   <section class="about" id="about" aria-labelledby="about-title">
     <h2 class="sr-only" id="about-title">Our dogs</h2>
@@ -1545,13 +1552,6 @@
     </div>
   </section>
 
-  <section class="contact quote-cta" id="contact" aria-labelledby="contact-title">
-    <h2 class="sr-only" id="contact-title">If your dog poops, we scoop. Get a free quote.</h2>
-    <div class="quote-actions">
-      <a class="quote-btn quote-btn--main" href="#request" data-open-quote>FREE QUOTE</a>
-      <a class="quote-btn quote-btn--text" href="sms:+17856008801?&amp;body=DOG" data-sms="contact"><span>TEXT <b>DOG</b> TO</span> (785) 600-8801</a>
-    </div>
-  </section>
 
   <dialog class="rq-dialog" id="request" aria-labelledby="request-title">
     <button class="rq-close" type="button" aria-label="Close quote form">&times;</button>
