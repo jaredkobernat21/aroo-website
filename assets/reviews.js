@@ -166,6 +166,55 @@
     start();
   }
 
+  // Profile card (home page): review count plus Open/Closed from the Business Profile hours.
+  var DEFAULT_PERIODS = [0, 1, 2, 3, 4, 5, 6].map(function (d) {
+    return { open: { day: d, hour: 7, minute: 0 }, close: { day: d, hour: 21, minute: 0 } };
+  });
+  function fmtTime(h, m) {
+    var ap = h >= 12 ? 'PM' : 'AM', hh = h % 12 || 12;
+    return hh + (m ? ':' + (m < 10 ? '0' : '') + m : '') + '\u00a0' + ap;
+  }
+  function gbpCard(card, data) {
+    var count = card.querySelector('.gbp-count');
+    if (count && data && data.count) count.textContent = '(' + data.count + ')';
+    var openEl = card.querySelector('.gbp-open'), nextEl = card.querySelector('.gbp-next');
+    if (!openEl || !window.Intl) return;
+    var periods = (data && data.periods && data.periods.length) ? data.periods : DEFAULT_PERIODS;
+    try {
+      // Current day and minute in Kansas time.
+      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+      var map = {};
+      parts.forEach(function (x) { map[x.type] = x.value; });
+      var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(map.weekday);
+      var now = day * 1440 + (+map.hour % 24) * 60 + (+map.minute);
+      var WEEK = 7 * 1440, best = null, current = null;
+      periods.forEach(function (p) {
+        if (!p.open || !p.close) return;
+        var o = p.open.day * 1440 + p.open.hour * 60 + (p.open.minute || 0);
+        var c = p.close.day * 1440 + p.close.hour * 60 + (p.close.minute || 0);
+        if (c <= o) c += WEEK;
+        if ((now >= o && now < c) || (now + WEEK >= o && now + WEEK < c)) current = p;
+        var wait = (o - now + WEEK) % WEEK;
+        if (!best || wait < best.wait) best = { wait: wait, p: p };
+      });
+      if (current) {
+        openEl.textContent = 'Open';
+        openEl.classList.remove('is-closed');
+        if (nextEl) nextEl.textContent = ' \u00b7 Closes ' + fmtTime(current.close.hour, current.close.minute || 0);
+      } else {
+        openEl.textContent = 'Closed';
+        openEl.classList.add('is-closed');
+        if (nextEl) {
+          if (best) {
+            var o = best.p.open, sameDay = o.day === day;
+            var label = sameDay ? '' : ' ' + ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][o.day];
+            nextEl.textContent = ' \u00b7 Opens ' + fmtTime(o.hour, o.minute || 0) + label;
+          } else nextEl.textContent = '';
+        }
+      }
+    } catch (e) {}
+  }
+
   function render(root, data) {
     var score = root.querySelector('.rv-score');
     var based = root.querySelector('.rv-based');
@@ -185,6 +234,9 @@
         based.hidden = false;
       }
     }
+
+    var gbp = root.querySelector('.gbp');
+    if (gbp) gbpCard(gbp, data);
 
     var list = (data && data.reviews) || [];
     if (!list.length) {

@@ -11,7 +11,8 @@
 
 const PLACE_ID = "ChIJY4iKqfIq2AIRIS_nS5wgfbI";
 const CACHE_MS = 60 * 60 * 1000;
-const FIELDS = "rating,userRatingCount,reviews,googleMapsUri,googleMapsLinks";
+const FIELDS =
+  "rating,userRatingCount,reviews,googleMapsUri,googleMapsLinks,displayName,primaryTypeDisplayName,nationalPhoneNumber,currentOpeningHours,regularOpeningHours";
 
 const ALLOWED_ORIGINS = new Set([
   "https://aroodog.com",
@@ -34,6 +35,12 @@ type Payload = {
   count: number;
   reviewsUrl: string;
   writeReviewUrl: string;
+  name: string | null;
+  category: string | null;
+  phone: string | null;
+  // Hours from the Business Profile, so the site's profile card matches Google.
+  periods: unknown[] | null;
+  weekdayHours: string[] | null;
   reviews: Review[];
 };
 
@@ -159,6 +166,11 @@ async function load(key: string): Promise<Payload> {
     count: p.userRatingCount || 0,
     reviewsUrl: p.googleMapsLinks?.reviewsUri || p.googleMapsUri || `https://www.google.com/maps/place/?q=place_id:${PLACE_ID}`,
     writeReviewUrl: "https://g.page/r/CSEv50ucIH2yEBM/review",
+    name: p.displayName?.text || null,
+    category: p.primaryTypeDisplayName?.text || null,
+    phone: p.nationalPhoneNumber || null,
+    periods: p.regularOpeningHours?.periods || null,
+    weekdayHours: p.regularOpeningHours?.weekdayDescriptions || null,
     reviews: reviews.length ? reviews : FEATURED,
   };
 }
