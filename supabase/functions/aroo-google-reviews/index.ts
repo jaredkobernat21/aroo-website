@@ -118,6 +118,16 @@ const FEATURED: Review[] = [
     published: null,
     url: null,
   },
+  {
+    author: "Tyler Schrock",
+    authorUrl: null,
+    photo: null,
+    text:
+      "Came out the next day and brought my dog some food. Things are tight and this was the help I needed.",
+    when: "",
+    published: null,
+    url: null,
+  },
 ];
 
 let cache: { at: number; data: Payload } | null = null;

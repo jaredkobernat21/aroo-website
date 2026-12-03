@@ -11,6 +11,24 @@
   var G = '<svg class="rv-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
   function stars(n) { var s = ''; for (var i = 0; i < n; i++) s += STAR; return '<span class="rv-stars" aria-label="' + n + ' out of 5 stars">' + s + '</span>'; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // Letter-avatar colors for reviewers without a photo, like Google's.
+  // Known colors are copied from the Business Profile; anyone else gets a
+  // steady color from Google's avatar palette, picked from their name.
+  var AVATAR_COLORS = {
+    'Jessica Anderson': '#853EAC',
+    'Keri Ahlf': '#4E9A52',
+    'Tucker Pruett': '#4A5154',
+    'Jessica W.': '#2B3F96',
+    'Seth P.': '#512DA8'
+  };
+  var AVATAR_PALETTE = ['#1A73E8', '#E8710A', '#188038', '#C5221F', '#7B1FA2', '#00796B', '#3949AB', '#C2185B', '#5D4037', '#0277BD'];
+  function avatarColor(name) {
+    name = String(name || '');
+    if (AVATAR_COLORS[name]) return AVATAR_COLORS[name];
+    var h = 0;
+    for (var i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0;
+    return AVATAR_PALETTE[h % AVATAR_PALETTE.length];
+  }
   // Reviewer photos we host ourselves, used when Google doesn't send one.
   var PHOTOS = {
     'Jeanette Wood': '/assets/reviews/jeanette.jpg',
@@ -27,7 +45,7 @@
     var url = safeUrl(r.url);
     var avatar = photo
       ? '<span class="rv-avatar"><img src="' + esc(photo) + '" alt="" referrerpolicy="no-referrer" loading="lazy" width="44" height="44"></span>'
-      : '<span class="rv-avatar" aria-hidden="true">' + esc(r.author.charAt(0).toUpperCase()) + '</span>';
+      : '<span class="rv-avatar" aria-hidden="true" style="background:' + avatarColor(r.author) + '">' + esc(r.author.charAt(0).toUpperCase()) + '</span>';
     var name = authorUrl
       ? '<a class="rv-name" href="' + esc(authorUrl) + '" target="_blank" rel="noopener">' + author + '</a>'
       : '<span class="rv-name">' + author + '</span>';
@@ -46,7 +64,7 @@
     var photo = safeUrl(r.photo || PHOTOS[r.author]);
     var avatar = photo
       ? '<span class="rv-avatar"><img src="' + esc(photo) + '" alt="" referrerpolicy="no-referrer" loading="lazy" width="64" height="64"></span>'
-      : '<span class="rv-avatar" aria-hidden="true">' + esc(String(r.author || '?').charAt(0).toUpperCase()) + '</span>';
+      : '<span class="rv-avatar" aria-hidden="true" style="background:' + avatarColor(r.author) + '">' + esc(String(r.author || '?').charAt(0).toUpperCase()) + '</span>';
     // "Read more" shows only when the quote is actually cut off (see fitMore).
     return '<figure class="rv-gcard">' + avatar +
       '<figcaption><span class="rv-name">' + author + '</span><span class="rv-src">Google review</span></figcaption>' +
