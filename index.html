@@ -738,13 +738,37 @@
     .home-reviews { background: #fff; padding: clamp(72px, 9vw, 130px) 24px clamp(56px, 7vw, 100px); }
     .home-reviews .rv { max-width: 1160px; margin: 0 auto; }
     /* Google-style search bar + Business Profile card above the reviews */
-    .gsearch { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-    .gs-bar { display: flex; align-items: center; gap: 14px; width: min(100%, 620px); padding: 13px 20px; border: 1px solid #DFE1E5; border-radius: 999px; background: #fff; box-shadow: 0 1px 6px rgba(32, 33, 36, 0.18); font-family: Arial, "Helvetica Neue", sans-serif; font-size: 18px; color: #202124; text-align: left; }
+    .gsearch { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 400px); justify-content: center; align-items: start; gap: 28px; text-align: left; }
+    .gs-left { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+    .gabout { margin-top: 70px; padding: 22px 24px 24px; border: 1px solid #DADCE0; border-radius: 22px; background: #fff; box-shadow: 0 1px 3px rgba(60, 64, 67, 0.12), 0 6px 18px rgba(60, 64, 67, 0.08); font-family: Roboto, Arial, "Helvetica Neue", sans-serif; color: #1F1F1F; transition: opacity 0.45s ease 0.15s, transform 0.45s ease 0.15s; }
+    .rv .gsearch, .rv .gabout { text-align: left; }
+    .gabout-title { margin: 0; font-size: 22px; font-weight: 500; line-height: 1.2; }
+    .gabout-list { margin: 14px 0 0; padding: 0; list-style: none; }
+    .gabout-list li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #ECECEC; font-size: 16px; line-height: 1.4; color: #474747; }
+    .gabout-list li:first-child { border-top: 0; }
+    .gabout-list strong { color: #1F1F1F; font-weight: 600; }
+    .gabout-list svg { width: 20px; height: 20px; flex: none; margin-top: 1px; color: #15B5B0; }
+    .gabout-link { display: inline-block; margin-top: 8px; color: #0F6E7A; font-size: 15.5px; font-weight: 500; text-decoration: none; }
+    .gabout-link:hover { text-decoration: underline; }
+    .gsearch.gs-anim .gabout { opacity: 0; transform: translateY(10px); }
+    .gsearch.gs-anim.gs-done .gabout { opacity: 1; transform: none; }
+    @media (max-width: 980px) {
+      .gsearch { grid-template-columns: minmax(0, 620px); }
+      .gabout { margin-top: 0; }
+    }
+    .gs-bar { display: flex; align-items: center; gap: 14px; width: 100%; box-sizing: border-box; padding: 13px 20px; border: 1px solid #DFE1E5; border-radius: 999px; background: #fff; box-shadow: 0 1px 6px rgba(32, 33, 36, 0.18); font-family: Arial, "Helvetica Neue", sans-serif; font-size: 18px; color: #202124; text-align: left; }
+    .gs-bar { position: relative; overflow: hidden; }
+    .gs-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; opacity: 0; transition: opacity 0.2s ease; }
+    .gs-progress::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 0; background: linear-gradient(90deg, #4285F4, #34A853, #FBBC04, #EA4335); }
+    .gsearch.gs-loading .gs-progress { opacity: 1; }
+    .gsearch.gs-loading .gs-progress::after { animation: gs-load 0.8s ease-in-out forwards; }
+    @keyframes gs-load { from { width: 0; } to { width: 100%; } }
+    .gsearch.gs-loading .gs-caret, .gsearch.gs-done .gs-caret { visibility: hidden; }
     .gs-g { width: 24px; height: 24px; flex: none; }
     .gs-mag { width: 22px; height: 22px; flex: none; margin-left: auto; }
     .gs-caret { width: 2px; height: 1.15em; margin-left: -12px; background: #202124; animation: gs-blink 1s steps(1) infinite; }
     @keyframes gs-blink { 50% { opacity: 0; } }
-    .gbp { width: min(100%, 620px); padding: 22px 22px 0; border: 1px solid #DADCE0; border-radius: 22px; background: #fff; text-align: left; box-shadow: 0 1px 3px rgba(60, 64, 67, 0.12), 0 6px 18px rgba(60, 64, 67, 0.08); font-family: Roboto, Arial, "Helvetica Neue", sans-serif; overflow: hidden; transition: opacity 0.45s ease, transform 0.45s ease; }
+    .gbp { width: 100%; box-sizing: border-box; padding: 22px 22px 0; border: 1px solid #DADCE0; border-radius: 22px; background: #fff; text-align: left; box-shadow: 0 1px 3px rgba(60, 64, 67, 0.12), 0 6px 18px rgba(60, 64, 67, 0.08); font-family: Roboto, Arial, "Helvetica Neue", sans-serif; overflow: hidden; transition: opacity 0.45s ease, transform 0.45s ease; }
     .gbp-name { margin: 0; font-size: 28px; font-weight: 400; line-height: 1.2; color: #1F1F1F; }
     .rv--grid .gbp-name .rv-badge { display: inline; padding: 0; border-radius: 0; background: none; color: inherit; font: inherit; }
     .gbp-name a:hover { text-decoration: underline; }
@@ -757,8 +781,8 @@
     .gbp-open.is-closed { color: #B3261E; }
     .gbp-actions { display: flex; gap: 10px; margin: 18px 0 0; overflow-x: auto; scrollbar-width: none; }
     .gbp-actions::-webkit-scrollbar { display: none; }
-    .gbp-actions a { display: inline-flex; flex: none; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: #D3F0F5; color: #0B4A5C; font-size: 15.5px; font-weight: 500; text-decoration: none; }
-    .gbp-actions a:hover { background: #BDE6EE; }
+    .gbp-actions a { display: inline-flex; flex: none; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: #1F2B2D; color: #fff; font-size: 15.5px; font-weight: 500; text-decoration: none; }
+    .gbp-actions a:hover { background: #34474A; }
     .gbp-actions svg { width: 19px; height: 19px; }
     .gbp-photos { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 6px; overflow: hidden; height: clamp(200px, 34vw, 260px); margin: 18px 0 0; }
     .rv .gbp .gbp-photos img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 14px; box-shadow: none; }
@@ -1276,13 +1300,14 @@
   <section class="home-reviews" id="reviews" aria-labelledby="home-reviews-title">
     <div class="rv rv--grid" data-reviews>
       <div class="rv-head gsearch">
-        <div class="gs-bar" role="img" aria-label="A Google search for dog poop">
+        <div class="gs-left">
+        <div class="gs-bar" role="img" aria-label="A Google search for Dog Poop Cleanup">
           <svg viewBox="0 0 48 48" class="gs-g" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
-          <span class="gs-query" aria-hidden="true">dog poop</span><span class="gs-caret" aria-hidden="true"></span>
+          <span class="gs-query" aria-hidden="true">Dog Poop Cleanup</span><span class="gs-caret" aria-hidden="true"></span><span class="gs-progress" aria-hidden="true"></span>
           <svg class="gs-mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#4285F4" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#4285F4" stroke-width="2.4" stroke-linecap="round"/></svg>
         </div>
         <article class="gbp">
-          <h2 class="gbp-name" id="home-reviews-title"><a class="rv-badge" href="https://www.google.com/maps/place/?q=place_id:ChIJY4iKqfIq2AIRIS_nS5wgfbI" target="_blank" rel="noopener">aroo dog poop cleanup</a></h2>
+          <h2 class="gbp-name" id="home-reviews-title"><a class="rv-badge" href="https://www.google.com/maps/place/?q=place_id:ChIJY4iKqfIq2AIRIS_nS5wgfbI" target="_blank" rel="noopener">Aroo Dog Poop Cleanup</a></h2>
           <p class="rv-score" hidden><span class="sr-only">Google rating </span><span class="rv-num"></span><span class="rv-stars-slot"></span><span class="gbp-count"></span></p>
           <p class="gbp-meta">Pet waste removal service</p>
           <p class="gbp-meta"><span class="gbp-open">Open</span><span class="gbp-next"> &middot; Closes 9&nbsp;PM</span></p>
@@ -1303,6 +1328,18 @@
             <a href="/dogs/">Photos</a>
           </nav>
         </article>
+        </div>
+        <aside class="gabout" aria-labelledby="gabout-title">
+          <h3 class="gabout-title" id="gabout-title">About</h3>
+          <ul class="gabout-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><strong>FREE scoop</strong> with weekly signup</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Starting at <strong>$14.99/week</strong></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Monthly autopay, cancel anytime</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Reminder texts &amp; gate photos</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Personal team that knows your dog&rsquo;s name</span></li>
+          </ul>
+          <a class="gabout-link" href="/pricing/">See pricing</a>
+        </aside>
       </div>
       <div class="rv-viewport" id="reviews-list">
         <div class="rv-track" aria-live="polite"></div>
@@ -1965,7 +2002,7 @@
     })();
   </script>
   <script>
-    // Types "dog poop" into the search bar when it scrolls into view, then shows the profile card.
+    // Types "Dog Poop Cleanup" into the search bar when it scrolls into view, then shows the profile card.
     (function () {
       var box = document.querySelector('.gsearch');
       if (!box || !('IntersectionObserver' in window)) return;
@@ -1979,8 +2016,12 @@
         var i = 0;
         (function type() {
           q.textContent = text.slice(0, ++i);
-          if (i < text.length) setTimeout(type, 110);
-          else setTimeout(function () { box.classList.add('gs-done'); }, 350);
+          if (i < text.length) setTimeout(type, 85);
+          else setTimeout(function () {
+            // Brief "loading results" bar, then reveal the profile card.
+            box.classList.add('gs-loading');
+            setTimeout(function () { box.classList.remove('gs-loading'); box.classList.add('gs-done'); }, 900);
+          }, 300);
         })();
       }, { threshold: 0.6 });
       io.observe(box.querySelector('.gs-bar'));
