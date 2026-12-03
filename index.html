@@ -736,7 +736,13 @@
 
     /* ---------- Home review preview ---------- */
     .home-reviews .rv-gcard { background: #fff; }
-    .home-reviews { background: #E6E9EA; padding: clamp(72px, 9vw, 130px) 24px clamp(56px, 7vw, 100px); }
+    .home-reviews .rv--grid .rv-arrow { background: #fff; color: #1F2B2D; }
+    .home-reviews .rv-arrow:disabled { opacity: 0.45; }
+    .home-reviews-ctas .btn-cyan { background: #fff; color: #1F2B2D; }
+    .home-reviews-ctas .btn-cyan:hover { background: #E6E9EA; }
+    .home-reviews-ctas .btn-outline-dark { border-color: #fff; color: #fff; }
+    .home-reviews-ctas .btn-outline-dark:hover { background: #fff; color: #1F2B2D; }
+    .home-reviews { background: #3A4447; padding: clamp(72px, 9vw, 130px) 24px clamp(56px, 7vw, 100px); }
     .home-reviews .rv { max-width: 1160px; margin: 0 auto; }
     /* Google-style search bar + Business Profile card above the reviews */
     .gsearch { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 400px); justify-content: center; align-items: start; gap: 28px; text-align: left; }
@@ -1760,7 +1766,7 @@
       });
 
       // Teal bars while they sit over the white part of the About section.
-      var lights = document.querySelectorAll('.home-reviews, .services, .about, .faq');
+      var lights = document.querySelectorAll('.about, .faq');
       var ticking = false;
       function checkLight() {
         ticking = false;
