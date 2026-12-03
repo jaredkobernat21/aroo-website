@@ -829,11 +829,13 @@
     .how-steps h3 { color: #0E3A3E; }
     .how .how-steps li { border-top-color: rgba(14, 58, 62, 0.28); }
     .how .how-steps p { color: #0E3A3E; }
-    .faq { background: #15B5B0; padding: 0 24px clamp(80px, 10vw, 140px); color: #0E3A3E; }
-    .faq .section-title, .faq-cta p { color: #fff; }
-    .faq .faq-list, .faq .faq-item { border-color: rgba(255,255,255,0.55); }
-    .faq .how-steps p, .faq .faq-panel p { color: #0E3A3E; }
-    .faq .faq-q:focus-visible { outline-color: #fff; }
+    .faq { background: #fff; padding: 0 24px clamp(80px, 10vw, 140px); color: #1F2B2D; }
+    .faq .section-title, .faq-cta p { color: #1F2B2D; }
+    .faq .faq-list, .faq .faq-item { border-color: #E1E5E6; }
+    .faq .how-steps p, .faq .faq-panel p { color: #3D4749; }
+    .faq .faq-q:focus-visible { outline-color: #15B5B0; }
+    .faq .faq-panel a { color: #0F6E7A; }
+    .faq .btn-outlined { border-color: #1F2B2D; }
     .section-title {
       margin: 0;
       font-family: "Archivo", "Arial Black", sans-serif;
@@ -902,7 +904,7 @@
     }
     .faq-q:focus-visible { outline: 2px solid var(--aroo-teal); outline-offset: 4px; border-radius: 4px; }
     /* Plus sign that turns into a minus when open */
-    .faq-icon { position: relative; flex: none; width: 28px; height: 28px; border-radius: 50%; background: #fff; }
+    .faq-icon { position: relative; flex: none; width: 28px; height: 28px; border-radius: 50%; background: #15B5B0; }
     .faq-icon::before, .faq-icon::after {
       content: "";
       position: absolute;
@@ -912,7 +914,7 @@
       height: 2px;
       margin: -1px 0 0 -6px;
       border-radius: 2px;
-      background: #15B5B0;
+      background: #fff;
       transition: transform 0.2s ease;
     }
     .faq-icon::after { transform: rotate(90deg); }
@@ -1263,7 +1265,7 @@
 
     /* ---------- Footer ---------- */
     .site-footer {
-      background: var(--aroo-teal);
+      background: #1F2B2D;
       color: #fff;
       padding: 22px 24px calc(22px + env(safe-area-inset-bottom));
       border-top: 1px solid rgba(255,255,255,0.35);
@@ -1464,32 +1466,6 @@
   </section>
 
 
-  <section class="about" id="about" aria-labelledby="about-title">
-    <h2 class="sr-only" id="about-title">Our dogs</h2>
-    <div class="about-body">
-      <div class="about-dog" role="region" aria-roledescription="carousel" aria-label="Dogs we take care of">
-        <div class="dog-track" id="dog-track">
-          <figure class="dog-slide" role="group" aria-roledescription="slide" aria-label="1 of 2">
-            <img src="assets/about/raina.jpg" width="800" height="800" alt="Raina, a golden retriever, sitting in the sun in a living room" loading="lazy" decoding="async">
-            <figcaption>Raina | Topeka, KS</figcaption>
-          </figure>
-          <figure class="dog-slide" role="group" aria-roledescription="slide" aria-label="2 of 2">
-            <img src="assets/about/ember.jpg" width="555" height="555" alt="Ember, a black and white border collie puppy, sitting on a porch step" loading="lazy" decoding="async">
-            <figcaption>Ember | Topeka, KS</figcaption>
-          </figure>
-        </div>
-        <div class="dog-controls">
-          <button class="dog-arrow" type="button" data-dir="-1" aria-label="Previous dog" aria-controls="dog-track"><span aria-hidden="true">&lsaquo;</span></button>
-          <div class="dog-dots">
-            <button type="button" aria-label="Show Raina" aria-current="true" data-i="0"></button>
-            <button type="button" aria-label="Show Ember" data-i="1"></button>
-          </div>
-          <button class="dog-arrow" type="button" data-dir="1" aria-label="Next dog" aria-controls="dog-track"><span aria-hidden="true">&rsaquo;</span></button>
-        </div>
-        <a class="btn btn-cyan about-more" href="/dogs/">Meet our dogs</a>
-      </div>
-    </div>
-  </section>
 
   <section class="faq" id="faq" aria-labelledby="faq-title">
     <div class="faq-inner">
@@ -1839,7 +1815,7 @@
       });
 
       // Teal bars while they sit over the white part of the About section.
-      var lights = document.querySelectorAll('.about, .faq');
+      var lights = document.querySelectorAll('.faq');
       var ticking = false;
       function checkLight() {
         ticking = false;

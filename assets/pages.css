@@ -139,7 +139,7 @@ main li + li { margin-top: 6px; }
 .cta .text-us { display: block; margin-top: 16px; font-weight: 600; color: #fff; }
 
 .site-footer {
-  background: var(--aroo-teal);
+  background: #1F2B2D;
   color: #fff;
   padding: 22px 24px calc(22px + env(safe-area-inset-bottom));
   font-weight: 600;
