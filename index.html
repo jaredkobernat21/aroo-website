@@ -1054,16 +1054,16 @@
       position: relative;
       isolation: isolate;
       display: flex;
-      align-items: flex-end;
+      align-items: center;
       justify-content: flex-start;
-      min-height: min(90svh, 860px);
-      padding: 0 clamp(20px, 7vw, 120px) clamp(40px, 8vh, 88px);
+      min-height: min(56.25vw, 92svh);
+      padding: 0 clamp(24px, 8vw, 140px);
       background: #1F2B2D;
       overflow: hidden;
     }
-    .quote-cta::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("assets/contact/contact-bg.jpg") 50% 50% / cover no-repeat; }
-    /* Darken the lower left so the buttons stand out. */
-    .quote-cta::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top right, rgba(0, 0, 0, 0.55), transparent 55%); }
+    /* Desktop: wide photo, woman and dog on the right, buttons in the open space on the left. */
+    .quote-cta::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("assets/contact/contactus-wide.jpg") 50% 70% / cover no-repeat; }
+    .quote-cta::after { content: none; }
     .quote-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 320px); }
     .quote-btn {
       display: flex;
@@ -1087,17 +1087,17 @@
     .quote-btn:hover { transform: translateY(-1px); }
     .quote-btn--main { background: #1F2B2D; color: #fff; font-size: clamp(18px, 1.9vw, 21px); }
     .quote-btn--main:hover { background: #34474A; }
-    .quote-btn--text { background: #fff; color: #1F2B2D; font-size: clamp(18px, 1.9vw, 21px); }
+    .quote-btn--text { background: #fff; color: #1F2B2D; border: 1px solid rgba(31, 43, 45, 0.12); font-size: clamp(18px, 1.9vw, 21px); }
     .quote-btn--text span { font-weight: 900; }
     .quote-btn--text b { color: #0F6E7A; }
     .quote-btn--text:hover { background: #E6E9EA; }
     @media (max-width: 640px) {
-      .quote-cta { min-height: 88svh; justify-content: center; padding: 0 16px 28px; }
+      .quote-cta { min-height: 92svh; align-items: flex-start; justify-content: center; padding: 36px 16px 0; }
       .quote-actions { flex-direction: row; gap: 10px; width: min(100%, 440px); }
       .quote-btn { flex: 1; min-height: 50px; padding: 10px 12px; }
       .quote-btn--main, .quote-btn--text { font-size: 16px; }
-      .quote-cta::before { background-image: url("assets/contact/contact-bg-1100.jpg"); background-position: 52% 50%; }
-      .quote-cta::after { background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent 50%); }
+      /* Phones: tall photo, buttons in the fog at the top. */
+      .quote-cta::before { background: url("assets/contact/contactus-bg-720.jpg") 60% 50% / cover no-repeat; }
     }
 
     /* ---------- Quote form pop-up ---------- */
