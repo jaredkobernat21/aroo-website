@@ -121,9 +121,12 @@ a.rv-name:hover { text-decoration: underline; }
   border-radius: 50%;
   background: var(--rv-teal);
   color: #fff;
-  font: 400 26px/1 "Jost", system-ui, sans-serif;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
   cursor: pointer;
 }
+.rv-arrow svg { display: block; width: 20px; height: 20px; }
 .rv-arrow:disabled { opacity: 0.35; cursor: default; }
 .rv-dots { display: flex; gap: 4px; }
 .rv-dots button { width: 22px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
