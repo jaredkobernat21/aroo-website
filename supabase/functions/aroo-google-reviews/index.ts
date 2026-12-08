@@ -79,6 +79,16 @@ const FEATURED: Review[] = [
     url: null,
   },
   {
+    author: "Heather R.",
+    authorUrl: null,
+    photo: null,
+    text:
+      "Seriously one of those things I didn’t even think was a thing 👏🙌🏼 I reached out by text and they were so responsive. It’s super affordable and they have monthly membership. I love that they just come and go and let you know when done by pictures. Do yourself a favor if you have dogs. Peace of mind is worth it!",
+    when: "",
+    published: null,
+    url: null,
+  },
+  {
     author: "Tucker Pruett",
     authorUrl: null,
     photo: null,

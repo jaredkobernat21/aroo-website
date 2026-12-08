@@ -19,7 +19,8 @@
     'Keri Ahlf': '#4E9A52',
     'Tucker Pruett': '#4A5154',
     'Jessica W.': '#2B3F96',
-    'Seth P.': '#512DA8'
+    'Seth P.': '#512DA8',
+    'Heather R.': '#5D4037'
   };
   var AVATAR_PALETTE = ['#1A73E8', '#E8710A', '#188038', '#C5221F', '#7B1FA2', '#00796B', '#3949AB', '#C2185B', '#5D4037', '#0277BD'];
   function avatarColor(name) {
