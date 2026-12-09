@@ -17,6 +17,7 @@ const ALLOWED_ORIGINS = new Set([
   "https://aroodog.com",
   "https://www.aroodog.com",
   "http://localhost:8642",
+  "http://localhost:8765",
 ]);
 
 const NOTIFY_TO = "hello@aroodog.com";
@@ -137,7 +138,8 @@ Deno.serve(async (req: Request) => {
   // ---- Validation ----
   const errors: Record<string, string> = {};
   const firstName = str(body.first_name, 60);
-  if (!firstName) errors.first_name = "Please enter your first name.";
+  // Optional: the home hero quick quote sends only zip, dogs and phone or email.
+  if (!firstName) { /* no name given */ }
   else if (firstName.length > 60) errors.first_name = "Please use 60 characters or fewer.";
   else if (/https?:|www\.|[<>]/i.test(firstName)) errors.first_name = "Please enter just your first name.";
 
@@ -145,10 +147,10 @@ Deno.serve(async (req: Request) => {
   if (!/^[0-9]{5}$/.test(zip)) errors.zip = "Please enter a 5-digit ZIP code.";
 
   const dogs = str(body.dogs, 3);
-  if (!["1", "2", "3+"].includes(dogs)) errors.dogs = "Please choose how many dogs.";
+  if (dogs !== "3+" && !/^[1-9][0-9]?$/.test(dogs)) errors.dogs = "Please enter how many dogs.";
 
   const service = str(body.service_type, 10);
-  if (!["weekly", "one_time"].includes(service)) errors.service_type = "Please choose weekly or one-time.";
+  if (service && !["weekly", "one_time"].includes(service)) errors.service_type = "Please choose weekly or one-time.";
 
   let phone: string | null = null;
   const phoneRaw = str(body.phone, 30);
@@ -184,7 +186,7 @@ Deno.serve(async (req: Request) => {
   }
 
   // ---- Save (success depends only on this) ----
-  const row = { first_name: firstName, zip, dogs, service_type: service, phone, email, notes, promo_code: promo };
+  const row = { first_name: firstName || null, zip, dogs, service_type: service || null, phone, email, notes, promo_code: promo };
   const saved = await db("aroo_service_requests", {
     method: "POST",
     headers: { Prefer: "return=representation" },
@@ -203,14 +205,14 @@ Deno.serve(async (req: Request) => {
   let emailStatus = "failed";
   const resendKey = Deno.env.get("RESEND_API_KEY");
   if (resendKey) {
-    const serviceLabel = service === "weekly" ? "Weekly" : "One-time";
-    const dogsLabel = dogs === "1" ? "1 dog" : dogs === "2" ? "2 dogs" : "3+ dogs";
+    const serviceLabel = service === "weekly" ? "Weekly" : service === "one_time" ? "One-time" : "Quick quote";
+    const dogsLabel = dogs === "1" ? "1 dog" : `${dogs} dogs`;
     const html = `
       <h2 style="margin:0 0 12px">New aroo. service request</h2>
-      <p><strong>Name:</strong> ${esc(firstName)}</p>
+      ${firstName ? `<p><strong>Name:</strong> ${esc(firstName)}</p>` : ""}
       <p><strong>ZIP:</strong> ${esc(zip)}</p>
       <p><strong>Dogs:</strong> ${esc(dogsLabel)}</p>
-      <p><strong>Service:</strong> ${esc(serviceLabel)}</p>
+      ${service ? `<p><strong>Service:</strong> ${esc(serviceLabel)}</p>` : `<p><strong>Source:</strong> Home page quick quote (zip + dogs)</p>`}
       ${phone ? `<p><strong>Phone:</strong> <a href="tel:${esc(phone.replace(/\D/g, ""))}">${esc(phone)}</a></p>` : ""}
       ${email ? `<p><strong>Email:</strong> <a href="mailto:${esc(email)}">${esc(email)}</a></p>` : ""}
       ${promo ? `<p><strong>Promo code:</strong> ${esc(promo)}</p>` : ""}
