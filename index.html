@@ -535,8 +535,8 @@
     .hero-sub--caps { text-transform: uppercase; letter-spacing: 0.14em; }
     /* Garet Bold loads from /assets/fonts once the font file is added; Jost bold stands in until then. */
     @font-face { font-family: "Garet"; src: url("/assets/fonts/Garet-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-    .hero-sub.hero-sub--tag { font-family: "Garet", "Jost", "Futura", system-ui, sans-serif; font-weight: 700; text-transform: uppercase; font-size: calc(min(64vw, 620px) / 27.2); letter-spacing: 0.06em; line-height: 1.2; white-space: nowrap; }
-    @media (max-width: 640px) { .hero-sub.hero-sub--tag { font-size: calc(72vw / 27.2); } }
+    .hero-sub.hero-sub--tag { font-family: "Garet", "Jost", "Futura", system-ui, sans-serif; font-weight: 700; text-transform: uppercase; font-size: calc(min(64vw, 620px) / 12.2); letter-spacing: 0.06em; margin-right: -0.06em; line-height: 1.2; white-space: nowrap; }
+    @media (max-width: 640px) { .hero-sub.hero-sub--tag { font-size: calc(72vw / 12.2); } }
 
     /* Hero quote bar: zip + number of dogs, then the button opens the quote form pre-filled. */
     .hero-quote {
@@ -1334,7 +1334,7 @@
     <div class="stage" id="stage"></div>
     <div class="hero-content">
       <h1 class="hero-h1"><img class="hero-wordmark" src="assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="" aria-hidden="true" fetchpriority="high"><span class="sr-only">aroo dog poop cleanup in Topeka &amp; Lawrence, Kansas</span></h1>
-      <p class="hero-sub hero-sub--tag">Pet Waste Removal Pooper Scooper Service</p>
+      <p class="hero-sub hero-sub--tag">Pet Waste Removal</p>
       <form class="hero-quote" id="hero-quote" novalidate aria-label="Start a free quote">
         <label class="sr-only" for="hq-zip">ZIP code</label>
         <input class="hq-zip" id="hq-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Zip code" aria-describedby="hq-err">
