@@ -236,3 +236,72 @@ a.rv-name:hover { text-decoration: underline; }
   .rv--grid .rv-viewport { margin: 32px -24px 0; }
   .rv--grid .rv-track { grid-auto-columns: 78%; padding: 4px 24px 8px; scroll-padding: 0 24px; }
 }
+
+/* Card row on white (home page): 3 across, Google logo top right, arrows at the sides. */
+.rv--cards { color: #1F2B2D; }
+.rv--cards .rv-score { margin-top: 22px; }
+.rv--cards .rv-num { color: #1F2B2D; font-size: clamp(44px, 5vw, 60px); }
+.rv--cards .rv-score .rv-stars { color: #15B5B0; font-size: clamp(30px, 3.6vw, 44px); gap: 6px; }
+.rv--cards .rv-based { color: #3D4749; font-size: 17px; }
+.rv--cards .rv-viewport { position: relative; overflow: visible; margin-top: clamp(32px, 4vw, 48px); padding: 0 56px; }
+.rv--cards .rv-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 48px) / 3);
+  gap: 24px;
+  min-height: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 6px 2px 10px;
+}
+.rv--cards .rv-track::-webkit-scrollbar { display: none; }
+.rv-rcard {
+  position: relative;
+  align-items: stretch;
+  padding: 22px 22px 20px;
+  border: 1px solid #E3E6E7;
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 1px 3px rgba(31, 43, 45, 0.05);
+}
+.rv-rcard:first-child, .rv-rcard:hover { border-color: #E3E6E7; background: #fff; }
+.rv--cards .rv-track:hover .rv-rcard:first-child:not(:hover) { border-color: #E3E6E7; background: #fff; }
+.rv-rcard .rv-g { position: absolute; top: 14px; right: 14px; width: 18px; height: 18px; margin: 0; }
+.rv-rcard blockquote {
+  margin: 0;
+  padding-right: 18px;
+  color: #1F2B2D;
+  font-size: 16.5px;
+  line-height: 1.6;
+  -webkit-line-clamp: 6;
+}
+.rv-rcard blockquote .rv-stars { display: inline-flex; vertical-align: -2px; margin: 0 4px 0 0; font-size: 17px; gap: 2px; color: #F4A71D; }
+.rv-rcard .rv-more { align-self: flex-start; margin-top: 6px; color: #1F2B2D; }
+.rv-rcard figcaption { flex-direction: row; align-items: center; gap: 12px; margin-top: auto; padding-top: 22px; }
+.rv-rcard figcaption > span { display: flex; flex-direction: column; gap: 2px; }
+.rv-rcard .rv-avatar { width: 40px; height: 40px; font-size: 17px; }
+.rv-rcard .rv-name { color: #1F2B2D; font-size: 16px; }
+.rv-rcard .rv-src { color: #6B7678; font-size: 14px; font-style: italic; }
+.rv--cards .rv-controls { margin: 0; }
+.rv--cards .rv-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px; height: 40px;
+  border: 1px solid #D5DADB;
+  background: #fff;
+  color: #1F2B2D;
+  box-shadow: 0 2px 8px rgba(31, 43, 45, 0.08);
+}
+.rv--cards .rv-arrow:hover:not(:disabled) { background: #1F2B2D; color: #fff; border-color: #1F2B2D; }
+.rv--cards .rv-prev { left: 0; }
+.rv--cards .rv-next { right: 0; }
+@media (max-width: 900px) { .rv--cards .rv-track { grid-auto-columns: calc((100% - 24px) / 2); } }
+@media (max-width: 600px) {
+  .rv--cards .rv-viewport { margin-left: -24px; margin-right: -24px; padding: 0; }
+  .rv--cards .rv-track { grid-auto-columns: 84%; gap: 14px; padding: 6px 24px 10px; scroll-padding: 0 24px; }
+  .rv--cards .rv-arrow { position: static; transform: none; }
+  .rv--cards .rv-controls { gap: 14px; margin-top: 18px; }
+}

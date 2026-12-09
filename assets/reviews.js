@@ -73,6 +73,21 @@
       '<button type="button" class="rv-more" aria-expanded="false" hidden>Read more</button></figure>';
   }
 
+  // Card row (home page): Google logo in the corner, stars leading into the
+  // quote, reviewer at the bottom.
+  function rowCard(r) {
+    var parts = String(r.author || '').trim().split(/\s+/);
+    var author = esc(parts.length > 1 ? parts[0] + ' ' + parts[parts.length - 1].charAt(0).toUpperCase() + '.' : parts[0]);
+    var photo = safeUrl(r.photo || PHOTOS[r.author]);
+    var avatar = photo
+      ? '<span class="rv-avatar"><img src="' + esc(photo) + '" alt="" referrerpolicy="no-referrer" loading="lazy" width="44" height="44"></span>'
+      : '<span class="rv-avatar" aria-hidden="true" style="background:' + avatarColor(r.author) + '">' + esc(String(r.author || '?').charAt(0).toUpperCase()) + '</span>';
+    return '<figure class="rv-gcard rv-rcard">' + G +
+      '<blockquote>' + stars(5) + ' ' + esc(r.text) + '</blockquote>' +
+      '<button type="button" class="rv-more" aria-expanded="false" hidden>Read more</button>' +
+      '<figcaption>' + avatar + '<span><span class="rv-name">' + author + '</span><span class="rv-src">Google review</span></span></figcaption></figure>';
+  }
+
   // Grid mode: a row of cards that scrolls sideways when there are more than fit.
   function wireGrid(root) {
     var track = root.querySelector('.rv-track');
@@ -262,8 +277,9 @@
       viewport.outerHTML = '<p class="rv-empty">Had a great experience? <a href="' + esc(writeUrl) + '" target="_blank" rel="noopener">Leave us a Google review</a>.</p>';
       return;
     }
-    var grid = root.classList.contains('rv--grid');
-    viewport.querySelector('.rv-track').innerHTML = list.map(grid ? gridCard : card).join('');
+    var rowMode = root.classList.contains('rv--cards');
+    var grid = rowMode || root.classList.contains('rv--grid');
+    viewport.querySelector('.rv-track').innerHTML = list.map(rowMode ? rowCard : grid ? gridCard : card).join('');
     viewport.querySelectorAll('.rv-more').forEach(function (b) {
       b.addEventListener('click', function () {
         var open = b.getAttribute('aria-expanded') !== 'true';
