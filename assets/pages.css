@@ -577,3 +577,39 @@ main section h3 { margin-top: 18px; }
   .hero-copy { margin: auto 0 0; }
   .hero-copy h1, .hero-copy .lede { margin-left: auto; margin-right: auto; }
 }
+
+/* ---------- Community: dog guides ---------- */
+.community-guides { background: #fff; padding: clamp(64px, 8vw, 110px) 24px; }
+.community-guides-inner { max-width: 1080px; margin: 0 auto; text-align: center; }
+.community-guides h2 {
+  margin: 0;
+  color: #1F2B2D;
+  font-family: "Archivo", "Arial Black", sans-serif;
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
+  font-size: clamp(28px, 4.2vw, 48px);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.community-guides-sub { margin: 10px 0 0; color: #3D4749; font-size: 18px; }
+.community-guides-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: clamp(28px, 4vw, 44px) 0 0; padding: 0; list-style: none; text-align: left; }
+.community-guides-list a {
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 16px 18px;
+  border: 1px solid #E1E5E6;
+  border-radius: 14px;
+  color: #1F2B2D;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.community-guides-list a:hover { border-color: #15B5B0; box-shadow: 0 8px 22px rgba(31, 43, 45, 0.08); }
+.community-guides-all { margin: 24px 0 0; }
+.community-guides-all a { color: #0F6E7A; font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 860px) { .community-guides-list { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .community-guides-list { grid-template-columns: 1fr; } }
