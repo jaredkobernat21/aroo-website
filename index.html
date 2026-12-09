@@ -533,7 +533,7 @@
     .hero-wordmark { display: block; width: min(64vw, 620px); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,0.25)); }
     @media (max-width: 640px) { .hero-wordmark { width: 72vw; } }
     .hero-sub--caps { text-transform: uppercase; letter-spacing: 0.14em; }
-    .hero-sub--chewy { font-family: "Chewy", "Comic Sans MS", cursive; font-weight: 400; font-size: clamp(26px, 3vw, 40px); letter-spacing: 0.01em; }
+    .hero-sub--chewy { font-family: "Chewy", "Comic Sans MS", cursive; font-weight: 400; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: 0.01em; }
 
     /* Hero quote bar: zip + number of dogs, then the button opens the quote form pre-filled. */
     .hero-quote {
@@ -559,15 +559,11 @@
     .hq-zip::placeholder { color: #6B7678; opacity: 1; }
     .hq-dogs {
       flex: 1 1 0;
-      padding: 0 34px 0 16px;
+      padding: 0 16px;
       border-left: 1px solid #DCE1E2;
       border-radius: 0;
-      -webkit-appearance: none;
-      appearance: none;
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231F2B2D' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 14px center / 12px 8px no-repeat;
-      cursor: pointer;
     }
-    .hq-dogs:invalid, .hq-dogs.is-empty { color: #6B7678; }
+    .hq-dogs::placeholder { color: #6B7678; opacity: 1; }
     .hq-zip:focus-visible, .hq-dogs:focus-visible { outline: 2px solid #15B5B0; outline-offset: -2px; }
     .hq-btn {
       flex: 0 0 auto;
@@ -1449,17 +1445,12 @@
     <div class="stage" id="stage"></div>
     <div class="hero-content">
       <h1 class="hero-h1"><img class="hero-wordmark" src="assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="" aria-hidden="true" fetchpriority="high"><span class="sr-only">aroo dog poop cleanup in Topeka &amp; Lawrence, Kansas</span></h1>
-      <p class="hero-sub hero-sub--chewy">Dog poop cleanup</p>
+      <p class="hero-sub hero-sub--chewy">Pet Waste Removal</p>
       <form class="hero-quote" id="hero-quote" novalidate aria-label="Start a free quote">
         <label class="sr-only" for="hq-zip">ZIP code</label>
         <input class="hq-zip" id="hq-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Zip code" aria-describedby="hq-err">
         <label class="sr-only" for="hq-dogs">Number of dogs</label>
-        <select class="hq-dogs" id="hq-dogs" name="dogs">
-          <option value="" selected># of dogs</option>
-          <option value="1">1 dog</option>
-          <option value="2">2 dogs</option>
-          <option value="3+">3+ dogs</option>
-        </select>
+        <input class="hq-dogs" id="hq-dogs" name="dogs" type="text" inputmode="numeric" maxlength="2" placeholder="# of dogs" autocomplete="off">
         <button class="hq-btn" type="submit" id="hero-cta">Free Quote</button>
       </form>
       <p class="hq-err" id="hq-err" role="alert"></p>
@@ -1959,9 +1950,7 @@
           var hqZip = document.getElementById('hq-zip');
           var hqDogs = document.getElementById('hq-dogs');
           var hqErr = document.getElementById('hq-err');
-          var syncDogs = function () { hqDogs.classList.toggle('is-empty', !hqDogs.value); };
-          syncDogs();
-          hqDogs.addEventListener('change', syncDogs);
+          hqDogs.addEventListener('input', function () { hqDogs.value = hqDogs.value.replace(/\D/g, '').slice(0, 2); });
           hqZip.addEventListener('input', function () { hqZip.value = hqZip.value.replace(/\D/g, '').slice(0, 5); hqErr.textContent = ''; });
           hq.addEventListener('submit', function (ev) {
             ev.preventDefault();
@@ -1969,9 +1958,14 @@
             if (zip && !/^\d{5}$/.test(zip)) { hqErr.textContent = 'Enter a 5-digit ZIP code.'; hqZip.focus(); return; }
             var fz = document.getElementById('rq-zip');
             if (fz && zip) fz.value = zip;
-            if (hqDogs.value) {
-              var r = form.querySelector('input[name="dogs"][value="' + hqDogs.value + '"]');
+            // The form's dog choices are 1, 2 and 3+. For more than 3, the exact
+            // count also goes in the notes so it reaches us with the request.
+            var n = parseInt(hqDogs.value, 10);
+            if (n > 0) {
+              var r = form.querySelector('input[name="dogs"][value="' + (n >= 3 ? '3+' : n) + '"]');
               if (r) r.checked = true;
+              var notes = document.getElementById('rq-notes');
+              if (notes && n > 3 && !notes.value.trim()) notes.value = n + ' dogs';
             }
             openQuote();
           });
