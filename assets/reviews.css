@@ -280,7 +280,7 @@ a.rv-name:hover { text-decoration: underline; }
 .rv-rcard blockquote .rv-stars { display: inline-flex; vertical-align: -2px; margin: 0 4px 0 0; font-size: 17px; gap: 2px; color: #15B5B0; }
 .rv-rcard .rv-more { align-self: flex-start; margin-top: 6px; color: #1F2B2D; }
 .rv-rcard figcaption { flex-direction: row; align-items: center; gap: 12px; margin-top: auto; padding-top: 22px; }
-.rv-rcard figcaption > span { display: flex; flex-direction: column; gap: 2px; }
+.rv-rcard figcaption > span:not(.rv-avatar) { display: flex; flex-direction: column; gap: 2px; }
 .rv-rcard .rv-avatar { width: 40px; height: 40px; font-size: 17px; }
 .rv-rcard .rv-name { color: #1F2B2D; font-size: 16px; }
 .rv-rcard .rv-src { color: #6B7678; font-size: 14px; font-style: italic; }
