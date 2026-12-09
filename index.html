@@ -1095,7 +1095,10 @@
       right: 24px;
       z-index: 1;
       margin: 0;
-      color: #1F2B2D;
+      color: #fff;
+      /* Charcoal outline: the stroke is drawn behind the fill, so it sits outside the letters. */
+      -webkit-text-stroke: 0.12em #1F2B2D;
+      paint-order: stroke fill;
       text-align: center;
       font-family: "Archivo", "Arial Black", sans-serif;
       font-weight: 900;
