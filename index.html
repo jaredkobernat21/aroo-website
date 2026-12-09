@@ -533,10 +533,8 @@
     .hero-wordmark { display: block; width: min(64vw, 620px); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,0.25)); }
     @media (max-width: 640px) { .hero-wordmark { width: 72vw; } }
     .hero-sub--caps { text-transform: uppercase; letter-spacing: 0.14em; }
-    /* Garet Bold loads from /assets/fonts once the font file is added; Jost bold stands in until then. */
-    @font-face { font-family: "Garet"; src: url("/assets/fonts/Garet-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-    .hero-sub.hero-sub--tag { font-family: "Garet", "Jost", "Futura", system-ui, sans-serif; font-weight: 700; text-transform: uppercase; font-size: calc(min(64vw, 620px) / 12.2); letter-spacing: 0.06em; margin-right: -0.06em; line-height: 1.2; white-space: nowrap; }
-    @media (max-width: 640px) { .hero-sub.hero-sub--tag { font-size: calc(72vw / 12.2); } }
+    .hero-sub.hero-sub--tag { font-family: "Archivo", "Arial Black", sans-serif; font-weight: 900; font-stretch: 125%; font-variation-settings: "wdth" 125; text-transform: uppercase; font-size: calc(min(64vw, 620px) / 15.1); letter-spacing: 0; line-height: 1.2; white-space: nowrap; }
+    @media (max-width: 640px) { .hero-sub.hero-sub--tag { font-size: calc(72vw / 15.1); } }
 
     /* Hero quote bar: zip + number of dogs, then the button opens the quote form pre-filled. */
     .hero-quote {
@@ -1325,7 +1323,7 @@
   <section class="home-why" id="reviews" aria-labelledby="why-title">
     <div class="why-inner" id="services">
       <p class="why-eyebrow">Topeka &middot; Lawrence &middot; Emporia &middot; Manhattan</p>
-      <h2 class="section-title why-title" id="why-title">Why choose aroo?</h2>
+      <h2 class="section-title why-title" id="why-title">We scoop dog poop</h2>
       <p class="why-lede">Year-round pooper scooper service on your schedule: twice weekly, weekly, biweekly, monthly, or one time.</p>
       <ul class="why-grid">
         <li class="why-card">
