@@ -1095,19 +1095,13 @@
       right: 24px;
       z-index: 1;
       margin: 0;
-      color: #fff;
-      /* Charcoal outline: the stroke is drawn behind the fill, so it sits outside the letters. */
-      -webkit-text-stroke: 0.12em #1F2B2D;
-      paint-order: stroke fill;
+      color: #192E30;
       text-align: center;
-      font-family: "Archivo", "Arial Black", sans-serif;
-      font-weight: 900;
-      font-stretch: 125%;
-      font-variation-settings: "wdth" 125;
-      font-size: clamp(28px, 3.5vw, 56px);
+      font-family: "Manrope", "Jost", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: clamp(36px, 5.2vw, 76px);
       line-height: 1.05;
-      letter-spacing: -0.01em;
-      text-transform: uppercase;
+      letter-spacing: -0.045em;
       text-wrap: balance;
     }
     .quote-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 320px); }
@@ -1120,11 +1114,9 @@
       min-height: 52px;
       padding: 12px 22px;
       border-radius: 999px;
-      font-family: "Archivo", "Arial Black", sans-serif;
-      font-weight: 900;
-      font-stretch: 125%;
-      font-variation-settings: "wdth" 125;
-      letter-spacing: 0.03em;
+      font-family: "Manrope", "Jost", system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
       text-decoration: none;
       text-align: center;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
@@ -1134,12 +1126,12 @@
     .quote-btn--main { background: #1F2B2D; color: #fff; font-size: clamp(18px, 1.9vw, 21px); }
     .quote-btn--main:hover { background: #34474A; }
     .quote-btn--text { background: #fff; color: #1F2B2D; border: 1px solid rgba(31, 43, 45, 0.12); font-size: clamp(18px, 1.9vw, 21px); }
-    .quote-btn--text span { font-weight: 900; }
+    .quote-btn--text span { font-weight: 700; }
     .quote-btn--text b { color: #0F6E7A; }
     .quote-btn--text:hover { background: #E6E9EA; }
     @media (max-width: 640px) {
       .quote-cta { min-height: 92svh; flex-direction: column; align-items: center; justify-content: flex-start; padding: 40px 16px 0; }
-      .quote-title { position: static; max-width: 12em; margin: 0 0 20px; font-size: clamp(28px, 8.4vw, 38px); }
+      .quote-title { position: static; max-width: 12em; margin: 0 0 20px; font-size: 36px; }
       .quote-actions { flex-direction: row; gap: 10px; width: min(100%, 440px); }
       .quote-btn { flex: 1; min-height: 50px; padding: 10px 12px; }
       .quote-btn--main, .quote-btn--text { font-size: 16px; }
@@ -1271,8 +1263,8 @@
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&family=Archivo:wdth,wght@125,900&family=Chewy&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&family=Archivo:wdth,wght@125,900&family=Chewy&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&family=Archivo:wdth,wght@125,900&family=Chewy&family=Manrope:wght@700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&family=Archivo:wdth,wght@125,900&family=Chewy&family=Manrope:wght@700;800&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/reviews.css?v=15">
 </head>
 <body>
@@ -1384,8 +1376,8 @@
   <section class="contact quote-cta" id="contact" aria-labelledby="contact-title">
     <h2 class="quote-title" id="contact-title">Enjoy a clean yard with your dog.</h2>
     <div class="quote-actions">
-      <a class="quote-btn quote-btn--main" href="#request" data-open-quote>FREE QUOTE</a>
-      <a class="quote-btn quote-btn--text" href="sms:+17856008801?&amp;body=DOG" data-sms="contact">TEXT US</a>
+      <a class="quote-btn quote-btn--main" href="#request" data-open-quote>Free quote</a>
+      <a class="quote-btn quote-btn--text" href="sms:+17856008801?&amp;body=DOG" data-sms="contact">Text us</a>
     </div>
   </section>
 
