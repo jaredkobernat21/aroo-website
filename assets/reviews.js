@@ -81,7 +81,7 @@
     var photo = safeUrl(r.photo || PHOTOS[r.author]);
     var avatar = photo
       ? '<span class="rv-avatar"><img src="' + esc(photo) + '" alt="" referrerpolicy="no-referrer" loading="lazy" width="44" height="44"></span>'
-      : '<span class="rv-avatar" aria-hidden="true" style="background:' + avatarColor(r.author) + '">' + esc(String(r.author || '?').charAt(0).toUpperCase()) + '</span>';
+      : '<span class="rv-avatar" aria-hidden="true" style="background:#15B5B0">' + esc(String(r.author || '?').charAt(0).toUpperCase()) + '</span>';
     return '<figure class="rv-gcard rv-rcard">' + G +
       '<blockquote>' + stars(5) + ' ' + esc(r.text) + '</blockquote>' +
       '<button type="button" class="rv-more" aria-expanded="false" hidden>Read more</button>' +

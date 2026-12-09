@@ -1089,6 +1089,26 @@
     /* Desktop: wide photo, woman and dog on the right, buttons in the open space on the left. */
     .quote-cta::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("assets/contact/contactus-wide.jpg") 50% 70% / cover no-repeat; }
     .quote-cta::after { content: none; }
+    /* Heading across the foggy sky at the top of the photo. */
+    .quote-title {
+      position: absolute;
+      top: clamp(36px, 6vw, 96px);
+      left: 24px;
+      right: 24px;
+      z-index: 1;
+      margin: 0;
+      color: #1F2B2D;
+      text-align: center;
+      font-family: "Archivo", "Arial Black", sans-serif;
+      font-weight: 900;
+      font-stretch: 125%;
+      font-variation-settings: "wdth" 125;
+      font-size: clamp(28px, 3.5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
     .quote-actions { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 320px); }
     .quote-btn {
       display: flex;
@@ -1117,7 +1137,8 @@
     .quote-btn--text b { color: #0F6E7A; }
     .quote-btn--text:hover { background: #E6E9EA; }
     @media (max-width: 640px) {
-      .quote-cta { min-height: 92svh; align-items: flex-start; justify-content: center; padding: 36px 16px 0; }
+      .quote-cta { min-height: 92svh; flex-direction: column; align-items: center; justify-content: flex-start; padding: 40px 16px 0; }
+      .quote-title { position: static; max-width: 12em; margin: 0 0 20px; font-size: clamp(28px, 8.4vw, 38px); }
       .quote-actions { flex-direction: row; gap: 10px; width: min(100%, 440px); }
       .quote-btn { flex: 1; min-height: 50px; padding: 10px 12px; }
       .quote-btn--main, .quote-btn--text { font-size: 16px; }
@@ -1305,7 +1326,7 @@
     <div class="why-inner" id="services">
       <p class="why-eyebrow">Topeka &middot; Lawrence &middot; Emporia &middot; Manhattan</p>
       <h2 class="section-title why-title" id="why-title">Why choose aroo?</h2>
-      <p class="why-lede">Year-round pet waste removal on the schedule that fits your yard: twice weekly, weekly, biweekly or monthly.</p>
+      <p class="why-lede">Year-round pooper scooper service on your schedule: twice weekly, weekly, biweekly, monthly, or one time.</p>
       <ul class="why-grid">
         <li class="why-card">
           <span class="why-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="20" width="32" height="20" rx="2"/><path d="M5 14h38v6H5zM24 14v26M24 14c-3-6-12-7-12-2s9 2 12 2zM24 14c3-6 12-7 12-2s-9 2-12 2z"/></svg></span>
@@ -1360,7 +1381,7 @@
   </section>
 
   <section class="contact quote-cta" id="contact" aria-labelledby="contact-title">
-    <h2 class="sr-only" id="contact-title">Get a free quote or text DOG to (785) 600-8801</h2>
+    <h2 class="quote-title" id="contact-title">Enjoy a clean yard with your dog.</h2>
     <div class="quote-actions">
       <a class="quote-btn quote-btn--main" href="#request" data-open-quote>FREE QUOTE</a>
       <a class="quote-btn quote-btn--text" href="sms:+17856008801?&amp;body=DOG" data-sms="contact">TEXT US</a>
@@ -1824,6 +1845,6 @@
       update();
     })();
   </script>
-  <script src="/assets/reviews.js?v=12" defer></script>
+  <script src="/assets/reviews.js?v=13" defer></script>
 </body>
 </html>
