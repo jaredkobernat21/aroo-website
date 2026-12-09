@@ -533,7 +533,7 @@
     .hero-wordmark { display: block; width: min(64vw, 620px); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,0.25)); }
     @media (max-width: 640px) { .hero-wordmark { width: 72vw; } }
     .hero-sub--caps { text-transform: uppercase; letter-spacing: 0.14em; }
-    .hero-sub--chewy { font-family: "Chewy", "Comic Sans MS", cursive; font-weight: 400; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: 0.01em; }
+    .hero-sub.hero-sub--chewy { font-family: "Chewy", "Comic Sans MS", cursive; font-weight: 400; font-size: min(5vw, 46px); letter-spacing: 0.01em; line-height: 1.1; white-space: nowrap; }
 
     /* Hero quote bar: zip + number of dogs, then the button opens the quote form pre-filled. */
     .hero-quote {
@@ -1331,7 +1331,7 @@
     <div class="stage" id="stage"></div>
     <div class="hero-content">
       <h1 class="hero-h1"><img class="hero-wordmark" src="assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="" aria-hidden="true" fetchpriority="high"><span class="sr-only">aroo dog poop cleanup in Topeka &amp; Lawrence, Kansas</span></h1>
-      <p class="hero-sub hero-sub--chewy">Pet Waste Removal</p>
+      <p class="hero-sub hero-sub--chewy">Pet Waste Removal Pooper Scooper Service</p>
       <form class="hero-quote" id="hero-quote" novalidate aria-label="Start a free quote">
         <label class="sr-only" for="hq-zip">ZIP code</label>
         <input class="hq-zip" id="hq-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Zip code" aria-describedby="hq-err">
