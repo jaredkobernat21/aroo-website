@@ -533,6 +533,63 @@
     .hero-wordmark { display: block; width: min(64vw, 620px); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,0.25)); }
     @media (max-width: 640px) { .hero-wordmark { width: 72vw; } }
     .hero-sub--caps { text-transform: uppercase; letter-spacing: 0.14em; }
+    .hero-sub--chewy { font-family: "Chewy", "Comic Sans MS", cursive; font-weight: 400; font-size: clamp(26px, 3vw, 40px); letter-spacing: 0.01em; }
+
+    /* Hero quote bar: zip + number of dogs, then the button opens the quote form pre-filled. */
+    .hero-quote {
+      display: flex;
+      align-items: center;
+      width: min(100%, 560px);
+      margin: clamp(20px, 2.4vw, 30px) auto 0;
+      padding: 6px;
+      border-radius: 999px;
+      background: #fff;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+      text-shadow: none;
+    }
+    .hq-zip, .hq-dogs {
+      min-width: 0;
+      height: 50px;
+      border: 0;
+      background: transparent;
+      color: #1F2B2D;
+      font: 600 17px/1.2 "Jost", "Futura", system-ui, sans-serif;
+    }
+    .hq-zip { flex: 1 1 0; padding: 0 18px; border-radius: 999px 0 0 999px; }
+    .hq-zip::placeholder { color: #6B7678; opacity: 1; }
+    .hq-dogs {
+      flex: 1 1 0;
+      padding: 0 34px 0 16px;
+      border-left: 1px solid #DCE1E2;
+      border-radius: 0;
+      -webkit-appearance: none;
+      appearance: none;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231F2B2D' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 14px center / 12px 8px no-repeat;
+      cursor: pointer;
+    }
+    .hq-dogs:invalid, .hq-dogs.is-empty { color: #6B7678; }
+    .hq-zip:focus-visible, .hq-dogs:focus-visible { outline: 2px solid #15B5B0; outline-offset: -2px; }
+    .hq-btn {
+      flex: 0 0 auto;
+      height: 50px;
+      padding: 0 28px;
+      border: 0;
+      border-radius: 999px;
+      background: #1F2B2D;
+      color: #fff;
+      font: 600 18px/1 "Jost", "Futura", system-ui, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+    .hq-btn:hover { background: #34474A; }
+    .hq-btn:focus-visible { outline: 3px solid #15B5B0; outline-offset: 2px; }
+    .hq-err { min-height: 1.4em; margin: 10px 0 0; font-weight: 600; font-size: 16px; }
+    .hq-err:empty { visibility: hidden; }
+    @media (max-width: 480px) {
+      .hero-quote { flex-wrap: wrap; border-radius: 28px; padding: 6px; }
+      .hq-zip { border-radius: 22px 0 0 22px; padding: 0 14px; }
+      .hq-btn { flex-basis: 100%; margin-top: 6px; }
+    }
     .sr-only {
       position: absolute !important;
       width: 1px; height: 1px;
@@ -1392,10 +1449,20 @@
     <div class="stage" id="stage"></div>
     <div class="hero-content">
       <h1 class="hero-h1"><img class="hero-wordmark" src="assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="" aria-hidden="true" fetchpriority="high"><span class="sr-only">aroo dog poop cleanup in Topeka &amp; Lawrence, Kansas</span></h1>
-      <p class="hero-sub hero-sub--caps">Dog poop cleanup</p>
-      <div class="hero-ctas">
-        <a class="btn btn-cyan" href="#request" id="hero-cta">Free Quote</a>
-      </div>
+      <p class="hero-sub hero-sub--chewy">Dog poop cleanup</p>
+      <form class="hero-quote" id="hero-quote" novalidate aria-label="Start a free quote">
+        <label class="sr-only" for="hq-zip">ZIP code</label>
+        <input class="hq-zip" id="hq-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Zip code" aria-describedby="hq-err">
+        <label class="sr-only" for="hq-dogs">Number of dogs</label>
+        <select class="hq-dogs" id="hq-dogs" name="dogs">
+          <option value="" selected># of dogs</option>
+          <option value="1">1 dog</option>
+          <option value="2">2 dogs</option>
+          <option value="3+">3+ dogs</option>
+        </select>
+        <button class="hq-btn" type="submit" id="hero-cta">Free Quote</button>
+      </form>
+      <p class="hq-err" id="hq-err" role="alert"></p>
     </div>
   </main>
 
@@ -1884,6 +1951,31 @@
           openQuote();
         });
         window.addEventListener('hashchange', function () { if (location.hash === '#request') openQuote(); });
+
+        // Hero bar: copy zip + dogs into the quote form, then open it so only
+        // name and a phone or email are left.
+        var hq = document.getElementById('hero-quote');
+        if (hq) {
+          var hqZip = document.getElementById('hq-zip');
+          var hqDogs = document.getElementById('hq-dogs');
+          var hqErr = document.getElementById('hq-err');
+          var syncDogs = function () { hqDogs.classList.toggle('is-empty', !hqDogs.value); };
+          syncDogs();
+          hqDogs.addEventListener('change', syncDogs);
+          hqZip.addEventListener('input', function () { hqZip.value = hqZip.value.replace(/\D/g, '').slice(0, 5); hqErr.textContent = ''; });
+          hq.addEventListener('submit', function (ev) {
+            ev.preventDefault();
+            var zip = hqZip.value.trim();
+            if (zip && !/^\d{5}$/.test(zip)) { hqErr.textContent = 'Enter a 5-digit ZIP code.'; hqZip.focus(); return; }
+            var fz = document.getElementById('rq-zip');
+            if (fz && zip) fz.value = zip;
+            if (hqDogs.value) {
+              var r = form.querySelector('input[name="dogs"][value="' + hqDogs.value + '"]');
+              if (r) r.checked = true;
+            }
+            openQuote();
+          });
+        }
         var qs = location.search;
         if (location.hash === '#request' || /[?&](promo|code|ref)=/i.test(qs)) openQuote();
       }
