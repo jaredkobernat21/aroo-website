@@ -277,7 +277,7 @@ a.rv-name:hover { text-decoration: underline; }
   line-height: 1.6;
   -webkit-line-clamp: 6;
 }
-.rv-rcard blockquote .rv-stars { display: inline-flex; vertical-align: -2px; margin: 0 4px 0 0; font-size: 17px; gap: 2px; color: #F4A71D; }
+.rv-rcard blockquote .rv-stars { display: inline-flex; vertical-align: -2px; margin: 0 4px 0 0; font-size: 17px; gap: 2px; color: #15B5B0; }
 .rv-rcard .rv-more { align-self: flex-start; margin-top: 6px; color: #1F2B2D; }
 .rv-rcard figcaption { flex-direction: row; align-items: center; gap: 12px; margin-top: auto; padding-top: 22px; }
 .rv-rcard figcaption > span { display: flex; flex-direction: column; gap: 2px; }
