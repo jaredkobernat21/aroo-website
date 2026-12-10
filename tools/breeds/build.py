@@ -16,8 +16,9 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=28"
+CSS = "/assets/pages.css?v=29"
 BASE = "https://aroodog.com"
+DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 
 
 def load_breeds():
@@ -119,7 +120,33 @@ def dots(level):
     return f'<span class="glance-dots" aria-hidden="true">{"".join(out)}</span>'
 
 
-def breed_page(b):
+def item_link(it):
+    # Optional: "link": ("Label", "https://...") on an item, e.g. a product recommendation.
+    if not it.get("link"):
+        return ""
+    label, href = it["link"]
+    rel = "sponsored noopener" if it.get("sponsored") else "noopener"
+    return f'\n<p><a href="{href}" rel="{rel}">{label}</a></p>'
+
+
+def more_breeds(b, breeds):
+    others = [o for o in breeds if o["slug"] != b["slug"]]
+    if not others:
+        return ""
+    lis = "".join(
+        f'\n            <li><a href="/understand-your-dog/{o["slug"]}/"><img src="/assets/breeds/{o["photo"]}-480.jpg" width="480" height="480" alt="" loading="lazy"><span>{o["name"]}</span></a></li>'
+        for o in others)
+    return f'''        <nav class="price-card breed-more" aria-label="More breeds">
+          <h2>More breeds</h2>
+          <ul>{lis}
+          </ul>
+          <p><a href="/understand-your-dog/">See all breeds</a></p>
+        </nav>
+
+'''
+
+
+def breed_page(b, breeds):
     url = f"{BASE}/understand-your-dog/{b['slug']}/"
     img = f"/assets/breeds/{b['photo']}"
     ld = {
@@ -195,7 +222,7 @@ def breed_page(b):
             h.append(f"""        <details class="pq" id="{it['id']}">
           <summary><h3>{it['q']}</h3></summary>
           <div class="pq-body">
-{it['body'].strip()}
+{it['body'].strip()}{item_link(it)}
           </div>
         </details>
 """)
@@ -208,14 +235,16 @@ def breed_page(b):
     h.append("""          <p class="breed-sign"><strong>aroo.</strong> For dogs &amp; their people.</p>
         </section>
 
-        <section class="price-card price-card--sources" id="sources">
+""")
+    h.append(more_breeds(b, breeds))
+    h.append("""        <section class="price-card price-card--sources" id="sources">
           <h2>Sources</h2>
           <ul>
 """)
     for name, link in b["sources"]:
         h.append(f'            <li><a href="{link}" rel="noopener">{name}</a></li>\n')
     h.append(f"""          </ul>
-          <p class="guide-note">Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice.</p>
+          <p class="guide-note">{b.get('disclaimer', DISCLAIMER)}</p>
           <p class="guide-note">Updated {b['updated_label']}. <a href="/understand-your-dog/">More breeds</a></p>
         </section>
       </div>
@@ -275,6 +304,7 @@ def directory(breeds):
         h.append(f"""      <li>
         <a href="/understand-your-dog/{b['slug']}/">
           <img src="{img}-480.jpg" srcset="{img}-480.jpg 480w, {img}-960.jpg 960w" sizes="(max-width: 640px) 78vw, 300px" width="480" height="480" alt="{b['photo_alt']}"{lazy}>
+          <em>{b['group']}</em>
           <strong>{b['name']}</strong>
           <span>{b['one_liner']}</span>
         </a>
@@ -295,7 +325,7 @@ def main():
     for b in breeds:
         d = OUT / b["slug"]
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(breed_page(b))
+        (d / "index.html").write_text(breed_page(b, breeds))
         print("built", d.relative_to(SITE))
     print("built understand-your-dog/index.html with", len(breeds), "breed(s)")
 
