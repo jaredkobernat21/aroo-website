@@ -59,11 +59,11 @@ const FEATURED: Review[] = [
     url: null,
   },
   {
-    author: "Keri Ahlf",
+    author: "Heather R.",
     authorUrl: null,
     photo: null,
     text:
-      "They showed up exactly when they said they would and came fully prepared with all the necessary supplies. They worked quickly and efficiently, took care to properly secure the gate so the dogs couldn't get out when they went outside, and made sure all the waste was taken care of. Everyone was extremely friendly, professional, and accommodating. No job was too big, and they went above and beyond to make sure everything was taken care of. I highly recommend this company! Great service from start to finish!",
+      "Seriously one of those things I didn’t even think was a thing 👏🙌🏼 I reached out by text and they were so responsive. It’s super affordable and they have monthly membership. I love that they just come and go and let you know when done by pictures. Do yourself a favor if you have dogs. Peace of mind is worth it!",
     when: "",
     published: null,
     url: null,
@@ -79,11 +79,11 @@ const FEATURED: Review[] = [
     url: null,
   },
   {
-    author: "Heather R.",
+    author: "Keri Ahlf",
     authorUrl: null,
     photo: null,
     text:
-      "Seriously one of those things I didn’t even think was a thing 👏🙌🏼 I reached out by text and they were so responsive. It’s super affordable and they have monthly membership. I love that they just come and go and let you know when done by pictures. Do yourself a favor if you have dogs. Peace of mind is worth it!",
+      "They showed up exactly when they said they would and came fully prepared with all the necessary supplies. They worked quickly and efficiently, took care to properly secure the gate so the dogs couldn't get out when they went outside, and made sure all the waste was taken care of. Everyone was extremely friendly, professional, and accommodating. No job was too big, and they went above and beyond to make sure everything was taken care of. I highly recommend this company! Great service from start to finish!",
     when: "",
     published: null,
     url: null,
