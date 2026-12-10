@@ -862,3 +862,6 @@ main .price-side > section + section { margin-top: 0; }
   .res-arrow { display: none; }
   .res-note { padding: 0 20px; }
 }
+.res-links { margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; }
+.res-link--inline { margin-top: 0; padding-top: 0; }
+.res-desc a[href^="tel:"] { white-space: nowrap; }
