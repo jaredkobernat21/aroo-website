@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=24">
+  <link rel="stylesheet" href="/assets/pages.css?v=25">
   <link rel="stylesheet" href="/assets/reviews.css?v=15">
   <script type="application/ld+json">
 {
@@ -48,10 +48,57 @@
       </ul>
       <a class="nav-cta" href="/#request">Quote</a>
     </nav>
-    <h1>Join the community!</h1>
-    <p class="lede">See why Topeka and Lawrence dog owners trust aroo for reliable, personal dog waste removal.</p>
-    <a class="hero-quote" href="/#request">Free quote</a>
+    <p class="rv-eyebrow">Community</p>
+    <h1>Local resources for dog owners</h1>
+    <p class="lede">Local businesses and groups for dogs &amp; their people in Topeka.</p>
   </header>
+
+  <!-- Local resources carousel. Add an <li class="res-card"> per partner. -->
+  <section class="res" id="resources" aria-label="Local resources">
+    <div class="res-inner">
+      <div class="res-viewport">
+        <button type="button" class="res-arrow res-prev" aria-label="Previous resources"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="res-track">
+          <li class="res-card">
+            <img class="res-avatar" src="/assets/community/stylynn-pups.jpg" width="480" height="480" alt="" loading="lazy" decoding="async">
+            <h3>Sty&rsquo;Lynn Pups &amp; Cuts</h3>
+            <p class="res-kind">Dog grooming</p>
+            <p class="res-desc">Dog grooming in Topeka.</p>
+          </li>
+          <li class="res-card">
+            <img class="res-avatar" src="/assets/community/amp-lawn.jpg" width="480" height="480" alt="" loading="lazy" decoding="async">
+            <h3>A.M.P. Lawn &amp; Landscape</h3>
+            <p class="res-kind">Lawn care &amp; landscaping</p>
+            <p class="res-desc">Lawn care and landscaping in Topeka.</p>
+            <a class="res-link" href="tel:+17855171063">(785) 517-1063 <span aria-hidden="true">&rarr;</span></a>
+          </li>
+          <li class="res-card">
+            <span class="res-avatar res-avatar--letter" aria-hidden="true">H</span>
+            <h3>Helping Hands Humane Society</h3>
+            <p class="res-kind">Animal shelter &amp; adoption</p>
+            <p class="res-desc">Topeka&rsquo;s nonprofit animal resource center. Adopt, foster, volunteer, or donate.</p>
+            <a class="res-link" href="https://www.hhhstopeka.org/" target="_blank" rel="noopener">hhhstopeka.org <span aria-hidden="true">&rarr;</span></a>
+          </li>
+          <li class="res-card">
+            <span class="res-avatar res-avatar--letter" aria-hidden="true">S</span>
+            <h3>Sunflower Pet PlayCare &amp; Spa</h3>
+            <p class="res-kind">Daycare, boarding &amp; grooming</p>
+            <p class="res-desc">Topeka daycare, boarding, training, grooming, and in-home pet sitting.</p>
+            <a class="res-link" href="https://sunflowerpet.net/" target="_blank" rel="noopener">sunflowerpet.net <span aria-hidden="true">&rarr;</span></a>
+          </li>
+          <li class="res-card">
+            <span class="res-avatar res-avatar--letter" aria-hidden="true">E</span>
+            <h3>Emory Lakes Luxury Apartments</h3>
+            <p class="res-kind">Dog-friendly living</p>
+            <p class="res-desc">Lakeside apartments in North Topeka with walking trails and an off-leash dog park.</p>
+            <a class="res-link" href="https://www.aspensquare.com/apartments/kansas/topeka/emory-lakes-luxury-apartments" target="_blank" rel="noopener">aspensquare.com <span aria-hidden="true">&rarr;</span></a>
+          </li>
+        </ul>
+        <button type="button" class="res-arrow res-next" aria-label="Next resources"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <p class="res-note">Listed to help local dog owners find good resources. A listing doesn&rsquo;t mean an organization endorses or partners with aroo.</p>
+    </div>
+  </section>
 
   <section class="community-rv" id="reviews" aria-labelledby="reviews-title">
     <div class="rv rv--cards" data-reviews>
@@ -101,34 +148,6 @@
       </aside>
 
       <div class="price-cards">
-        <!-- Local resources. Add a <details> per partner. -->
-        <section class="price-card" id="resources" aria-labelledby="resources-title">
-          <h2 id="resources-title">Local resources</h2>
-          <p class="card-sub">for dogs &amp; their people</p>
-          <details class="pq">
-            <summary><h3>Helping Hands Humane Society<span class="pq-kind">Animal shelter &amp; adoption</span></h3></summary>
-            <div class="pq-body">
-              <p>Topeka&rsquo;s nonprofit animal resource center. Adopt, foster, volunteer, or donate.</p>
-              <p><a href="https://www.hhhstopeka.org/" target="_blank" rel="noopener">hhhstopeka.org <span aria-hidden="true">&rarr;</span></a></p>
-            </div>
-          </details>
-          <details class="pq">
-            <summary><h3>Sunflower Pet PlayCare &amp; Spa<span class="pq-kind">Daycare, boarding &amp; grooming</span></h3></summary>
-            <div class="pq-body">
-              <p>Topeka daycare, boarding, training, grooming, and in-home pet sitting.</p>
-              <p><a href="https://sunflowerpet.net/" target="_blank" rel="noopener">sunflowerpet.net <span aria-hidden="true">&rarr;</span></a></p>
-            </div>
-          </details>
-          <details class="pq">
-            <summary><h3>Emory Lakes Luxury Apartments<span class="pq-kind">Dog-friendly living</span></h3></summary>
-            <div class="pq-body">
-              <p>Lakeside apartments in North Topeka with walking trails and an off-leash dog park.</p>
-              <p><a href="https://www.aspensquare.com/apartments/kansas/topeka/emory-lakes-luxury-apartments" target="_blank" rel="noopener">aspensquare.com <span aria-hidden="true">&rarr;</span></a></p>
-            </div>
-          </details>
-          <p class="price-note">Listed to help local dog owners find good resources. A listing doesn&rsquo;t mean an organization endorses or partners with aroo.</p>
-        </section>
-
         <section class="price-card" id="guides" aria-labelledby="guides-title">
           <h2 id="guides-title">Dog guides</h2>
           <p class="card-sub">Local know-how for Topeka &amp; Lawrence dog owners</p>
@@ -163,6 +182,23 @@
       <span class="footer-links"><a href="/">Topeka</a> <a href="/lawrence/">Lawrence</a> <a href="/emporia/">Emporia</a> <a href="/service-area/">Service area</a> <a href="/how-it-works/">How it works</a> <a href="/one-time-cleanup/">One-time cleanup</a> <a href="/pricing/">Pricing</a> <a href="/commercial/">Commercial</a> <a href="/community/" aria-current="page">Community</a> <a href="/guides/">Guides</a> <a href="/dogs/">Our dogs</a> <a href="/terms/">Terms of Service</a> <a href="/privacy/">Privacy Policy</a></span>
     </div>
   </footer>
+  <script>
+    (function () {
+      var track = document.querySelector('.res-track');
+      if (!track) return;
+      var prev = document.querySelector('.res-prev'), next = document.querySelector('.res-next');
+      function step() { var c = track.querySelector('.res-card'); return c ? c.getBoundingClientRect().width + 20 : 300; }
+      function update() {
+        prev.disabled = track.scrollLeft < 4;
+        next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      }
+      prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+      track.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
+  </script>
   <script src="/assets/reviews.js?v=13" defer></script>
 </body>
 </html>
