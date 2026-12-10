@@ -709,3 +709,4 @@ main .price-card--toc li + li { margin-top: 4px; }
   .price-card { border-radius: 22px; }
   .pq-body { padding-right: 0; }
 }
+.price-main--spaced { padding-top: clamp(56px, 7vw, 96px); }

@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=19">
+  <link rel="stylesheet" href="/assets/pages.css?v=20">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,52 +73,104 @@
     </div>
   </header>
 
-  <main>
-    <section>
-      <h2>Who we work with</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Apartment communities</h3>
-          <p>Shared lawns, dog runs, and walking paths that residents and their dogs use every day.</p>
-        </div>
-        <div class="card">
-          <h3>HOAs &amp; neighborhoods</h3>
-          <p>Common areas, entrances, and green spaces that set the tone for the whole neighborhood.</p>
-        </div>
-        <div class="card">
-          <h3>Property managers</h3>
-          <p>One local contact for the properties you manage, with a plan built around each site.</p>
-        </div>
-        <div class="card">
-          <h3>Pet-friendly businesses</h3>
-          <p>Outdoor areas at businesses that welcome dogs, kept clean for customers and their pets.</p>
-        </div>
+  <main class="price-main price-main--spaced">
+    <div class="price-layout">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" id="why-aroo">
+          <h2>Why aroo</h2>
+          <p>We&rsquo;re a locally owned Topeka business serving <a href="/">Topeka</a>, <a href="/lawrence/">Lawrence</a>, and <a href="/service-area/">nearby towns</a>. You get a friendly, reliable team that sets a clear schedule, confirms the price and scope before starting, and keeps you in the loop. It&rsquo;s the same care we bring to every home we serve. Property pricing is custom, and you can see our residential <a href="/pricing/">pricing</a> for reference. Want to see what customers say? <a href="/community/">Read our reviews</a>.</p>
+          <a class="price-btn" href="#property-quote">Request a property quote</a>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#who">Who we work with</a></li>
+            <li><a href="#services">Services for properties</a></li>
+            <li><a href="#how">How it works</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div class="price-cards">
+        <section class="price-card" id="who">
+          <h2>Who we work with</h2>
+        <details class="pq">
+          <summary><h3>Apartment communities</h3></summary>
+          <div class="pq-body">
+            <p>Shared lawns, dog runs, and walking paths that residents and their dogs use every day.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>HOAs &amp; neighborhoods</h3></summary>
+          <div class="pq-body">
+            <p>Common areas, entrances, and green spaces that set the tone for the whole neighborhood.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Property managers</h3></summary>
+          <div class="pq-body">
+            <p>One local contact for the properties you manage, with a plan built around each site.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Pet-friendly businesses</h3></summary>
+          <div class="pq-body">
+            <p>Outdoor areas at businesses that welcome dogs, kept clean for customers and their pets.</p>
+          </div>
+        </details>
+        </section>
+
+        <section class="price-card" id="services">
+          <h2>Services for properties</h2>
+        <details class="pq">
+          <summary><h3>Shared lawn &amp; common-area cleanup</h3></summary>
+          <div class="pq-body">
+            <p>We clear dog waste from the lawns, paths, and pet areas residents use most.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Scheduled property maintenance</h3></summary>
+          <div class="pq-body">
+            <p>Recurring visits on a schedule that fits your property.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>One-time property cleanup</h3></summary>
+          <div class="pq-body">
+            <p>A full reset before a move-in season, an inspection, or a community event.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Custom service plans</h3></summary>
+          <div class="pq-body">
+            <p>Visit frequency and coverage set around your property&rsquo;s size and needs.</p>
+          </div>
+        </details>
+        </section>
+
+        <section class="price-card" id="how">
+          <h2>How it works</h2>
+        <details class="pq">
+          <summary><h3>1. Tell us about your property</h3></summary>
+          <div class="pq-body">
+            <p>Share the property, the areas you want covered, and how often.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>2. Get a custom plan</h3></summary>
+          <div class="pq-body">
+            <p>We&rsquo;ll follow up to confirm the scope, schedule, and price with you.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>3. Leave it to us</h3></summary>
+          <div class="pq-body">
+            <p>We keep your shared spaces clean and stay in touch if anything needs to change.</p>
+          </div>
+        </details>
+        </section>
       </div>
-    </section>
-
-    <section>
-      <h2>Services for properties</h2>
-      <ul class="check-list">
-        <li><strong>Shared lawn &amp; common-area cleanup.</strong> We clear dog waste from the lawns, paths, and pet areas residents use most.</li>
-        <li><strong>Scheduled property maintenance.</strong> Recurring visits on a schedule that fits your property.</li>
-        <li><strong>One-time property cleanup.</strong> A full reset before a move-in season, an inspection, or a community event.</li>
-        <li><strong>Custom service plans.</strong> Visit frequency and coverage set around your property&rsquo;s size and needs.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>Tell us about your property.</strong> Share the property, the areas you want covered, and how often.</li>
-        <li><strong>Get a custom plan.</strong> We&rsquo;ll follow up to confirm the scope, schedule, and price with you.</li>
-        <li><strong>Leave it to us.</strong> We keep your shared spaces clean and stay in touch if anything needs to change.</li>
-      </ol>
-    </section>
-
-    <section>
-      <h2>Why aroo</h2>
-      <p>We&rsquo;re a locally owned Topeka business serving <a href="/">Topeka</a>, <a href="/lawrence/">Lawrence</a>, and <a href="/service-area/">nearby towns</a>. You get a friendly, reliable team that sets a clear schedule, confirms the price and scope before starting, and keeps you in the loop. It&rsquo;s the same care we bring to every home we serve. Property pricing is custom, and you can see our residential <a href="/pricing/">pricing</a> for reference. Want to see what customers say? <a href="/community/">Read our reviews</a>.</p>
-    </section>
+    </div>
   </main>
 
   <section class="property-quote" id="property-quote" aria-labelledby="pq-title">
