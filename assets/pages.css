@@ -947,3 +947,9 @@ main .breed-more li + li { margin-top: 0; }
 .sci-refs { margin: 0 0 14px; padding-left: 1.3em; font-size: 15px; }
 .sci-refs a, .sci-box a { color: #1F2B2D; }
 .page-light .sci-box a, .page-light .sci-refs li a { color: #1F2B2D; }
+.term-box { margin: 10px 0 18px; padding: 20px 22px 6px; border: 1px solid #E3E9E9; border-radius: 20px; background: #F6F8F8; }
+.term-list { margin: 0; }
+.term-list div { padding: 12px 0; border-top: 1px solid #E3E9E9; }
+.term-list div:first-child { border-top: 0; padding-top: 4px; }
+.term-list dt { color: #1F2B2D; font-weight: 600; font-size: 18px; }
+.term-list dd { margin: 2px 0 0; color: #3D4749; font-size: 16px; line-height: 1.5; }

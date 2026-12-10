@@ -16,7 +16,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=30"
+CSS = "/assets/pages.css?v=31"
 BASE = "https://aroodog.com"
 DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 
@@ -129,6 +129,17 @@ def item_link(it):
     return f'\n<p><a href="{href}" rel="{rel}">{label}</a></p>'
 
 
+def defs_box(defs, label=""):
+    # Optional always-visible list of terms, e.g. alertness vs. fear vs. aggression.
+    rows = "".join(f'\n              <div><dt>{t}</dt><dd>{d}</dd></div>' for t, d in defs)
+    lab = f'\n            <p class="sci-label">{label}</p>' if label else ""
+    return f'''          <div class="term-box">{lab}
+            <dl class="term-list">{rows}
+            </dl>
+          </div>
+'''
+
+
 def science_box(sc):
     # Optional research callout on a section: {"label", "body" (HTML), "refs": [(label, url), ...]}
     refs = "".join(f'\n              <li><a href="{u}" rel="noopener">{l}</a></li>' for l, u in sc.get("refs", []))
@@ -230,6 +241,8 @@ def breed_page(b, breeds):
             h.append(f'          <p class="breed-intro">{s["intro"]}</p>\n')
         if s.get("science"):
             h.append(science_box(s["science"]))
+        if s.get("defs"):
+            h.append(defs_box(s["defs"], s.get("defs_label", "")))
         if s.get("feature"):
             h.append(f'          <p class="breed-feature">{s["feature"]}</p>\n')
         for it in s["items"]:
