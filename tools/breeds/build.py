@@ -16,7 +16,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=29"
+CSS = "/assets/pages.css?v=30"
 BASE = "https://aroodog.com"
 DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 
@@ -129,8 +129,20 @@ def item_link(it):
     return f'\n<p><a href="{href}" rel="{rel}">{label}</a></p>'
 
 
+def science_box(sc):
+    # Optional research callout on a section: {"label", "body" (HTML), "refs": [(label, url), ...]}
+    refs = "".join(f'\n              <li><a href="{u}" rel="noopener">{l}</a></li>' for l, u in sc.get("refs", []))
+    refs_html = f'\n            <p class="sci-refs-title">Research</p>\n            <ol class="sci-refs">{refs}\n            </ol>' if refs else ""
+    return f'''          <aside class="sci-box" aria-label="{sc.get("label", "The science")}">
+            <p class="sci-label">{sc.get("label", "The science")}</p>
+{sc["body"].strip()}{refs_html}
+          </aside>
+'''
+
+
 def more_breeds(b, breeds):
     others = [o for o in breeds if o["slug"] != b["slug"]]
+    others.sort(key=lambda o: o["group"] != b["group"])  # same group first
     if not others:
         return ""
     lis = "".join(
@@ -216,6 +228,8 @@ def breed_page(b, breeds):
         h.append(f'        <section class="price-card" id="{s["id"]}">\n          <h2>{s["title"]}</h2>\n')
         if s.get("intro"):
             h.append(f'          <p class="breed-intro">{s["intro"]}</p>\n')
+        if s.get("science"):
+            h.append(science_box(s["science"]))
         if s.get("feature"):
             h.append(f'          <p class="breed-feature">{s["feature"]}</p>\n')
         for it in s["items"]:

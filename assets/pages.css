@@ -940,3 +940,10 @@ main .breed-more li + li { margin-top: 0; }
 .breed-more img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 1px solid #CFD6D7; }
 .breed-more li a:hover span { text-decoration: underline; }
 .page-light .breed-more li a { color: #1F2B2D; }
+.sci-box { margin: 10px 0 18px; padding: 20px 22px 8px; border: 1px solid #E3E9E9; border-radius: 20px; background: #F6F8F8; color: #3D4749; }
+.sci-box p { font-size: 17px; }
+.sci-label, .sci-refs-title { margin: 0 0 8px !important; color: #1F2B2D; font-size: 12px !important; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.sci-refs-title { margin-top: 16px !important; }
+.sci-refs { margin: 0 0 14px; padding-left: 1.3em; font-size: 15px; }
+.sci-refs a, .sci-box a { color: #1F2B2D; }
+.page-light .sci-box a, .page-light .sci-refs li a { color: #1F2B2D; }
