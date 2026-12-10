@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -166,10 +166,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -184,42 +184,79 @@
     <span class="price-tag">Starting at $14.99</span>
   </header>
 
-  <main>
-    <section>
-      <h2>When a one-time cleanup makes sense</h2>
-      <div class="cards">
-        <div class="card"><h3>Spring thaw</h3><p>Winter buries a lot. Once the snow melts, we clear the yard so it&rsquo;s ready for the season.</p></div>
-        <div class="card"><h3>Moving in or out</h3><p>Hand over a clean yard at move-out, or start fresh at a new place.</p></div>
-        <div class="card"><h3>Selling your home</h3><p>Get the yard ready before photos and showings.</p></div>
-        <div class="card"><h3>Parties and guests</h3><p>A clean yard before a cookout, a birthday, or family coming to town.</p></div>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>Tell us about your yard. It takes under a minute.</p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+          <p class="side-text"><a href="sms:+17856008801?&amp;body=DOG">or text DOG to (785) 600-8801</a></p>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#when-a-one-time-cleanup-makes-sense">When a one-time cleanup makes sense</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#one-time-cleanup-questions">One-time cleanup questions</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div class="price-cards">
+        <section class="price-card" id="when-a-one-time-cleanup-makes-sense">
+            <h2>When a one-time cleanup makes sense</h2>
+            <div class="cards">
+              <div class="card"><h3>Spring thaw</h3><p>Winter buries a lot. Once the snow melts, we clear the yard so it&rsquo;s ready for the season.</p></div>
+              <div class="card"><h3>Moving in or out</h3><p>Hand over a clean yard at move-out, or start fresh at a new place.</p></div>
+              <div class="card"><h3>Selling your home</h3><p>Get the yard ready before photos and showings.</p></div>
+              <div class="card"><h3>Parties and guests</h3><p>A clean yard before a cookout, a birthday, or family coming to town.</p></div>
+            </div>
+            <p style="margin-top:18px">Fell behind? It happens. A one-time cleanup gets you back to zero, and you can switch to <a href="/#services">weekly service</a> afterward if you want to keep it that way. Your first weekly scoop is free.</p>
+        </section>
+
+        <section class="price-card" id="how-it-works">
+            <h2>How it works</h2>
+            <ol class="steps">
+              <li><strong>Tell us about your yard.</strong> Your address, number of dogs, and anything we should know.</li>
+              <li><strong>Get your price.</strong> It depends on the number of dogs, and you&rsquo;ll know it before we start.</li>
+              <li><strong>We clean up.</strong> You don&rsquo;t need to be home. Waste is bagged and left in your trash bin, or hauled away. Your choice.</li>
+              <li><strong>Pay after the job.</strong> You get an invoice with a photo of the finished yard. Pay through Stripe, by check, or Venmo.</li>
+            </ol>
+        </section>
+
+        <section class="price-card" id="one-time-cleanup-questions">
+          <h2>One-time cleanup questions</h2>
+          <details class="pq">
+            <summary><h3>How much does a one-time cleanup cost?</h3></summary>
+            <div class="pq-body">
+            <p>Starting at $14.99, depending on the number of dogs. See <a href="/pricing/">pricing</a>.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Do I have to sign up for weekly service?</h3></summary>
+            <div class="pq-body">
+            <p>No. A one-time cleanup is a single visit with no commitment.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Where do you offer one-time cleanups?</h3></summary>
+            <div class="pq-body">
+            <p>Everywhere we serve: Topeka, Lawrence, Silver Lake, Rossville, St. Marys, Auburn, Maple Hill, Wakarusa, Tecumseh, Perry, Meriden, and Hoyt. See our <a href="/service-area/">service area</a>.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>What if there&rsquo;s snow or standing water?</h3></summary>
+            <div class="pq-body">
+            <p>Snow, ice, or standing water can make some waste hard to reach. We&rsquo;ll let you know, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
+            </div>
+          </details>
+        </section>
       </div>
-      <p style="margin-top:18px">Fell behind? It happens. A one-time cleanup gets you back to zero, and you can switch to <a href="/#services">weekly service</a> afterward if you want to keep it that way. Your first weekly scoop is free.</p>
-    </section>
-
-    <section>
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>Tell us about your yard.</strong> Your address, number of dogs, and anything we should know.</li>
-        <li><strong>Get your price.</strong> It depends on the number of dogs, and you&rsquo;ll know it before we start.</li>
-        <li><strong>We clean up.</strong> You don&rsquo;t need to be home. Waste is bagged and left in your trash bin, or hauled away. Your choice.</li>
-        <li><strong>Pay after the job.</strong> You get an invoice with a photo of the finished yard. Pay through Stripe, by check, or Venmo.</li>
-      </ol>
-    </section>
-
-    <section class="faq-list">
-      <h2>One-time cleanup questions</h2>
-      <h3>How much does a one-time cleanup cost?</h3>
-      <p>Starting at $14.99, depending on the number of dogs. See <a href="/pricing/">pricing</a>.</p>
-      <h3>Do I have to sign up for weekly service?</h3>
-      <p>No. A one-time cleanup is a single visit with no commitment.</p>
-      <h3>Where do you offer one-time cleanups?</h3>
-      <p>Everywhere we serve: Topeka, Lawrence, Silver Lake, Rossville, St. Marys, Auburn, Maple Hill, Wakarusa, Tecumseh, Perry, Meriden, and Hoyt. See our <a href="/service-area/">service area</a>.</p>
-      <h3>What if there&rsquo;s snow or standing water?</h3>
-      <p>Snow, ice, or standing water can make some waste hard to reach. We&rsquo;ll let you know, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
-    </section>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Book a one-time cleanup</h2>
     <p>It takes under a minute. No account needed.</p>
     <a class="button" href="/?service=one_time#request">Request service</a>

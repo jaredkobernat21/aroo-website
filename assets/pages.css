@@ -773,3 +773,24 @@ main .side-dogs li + li { margin-top: 0; }
 .side-dogs img { height: auto; }
 main .price-side > section + section { margin-top: 0; }
 @media (max-width: 900px) { .price-layout--side-last .price-side { order: 2; } }
+
+/* ---------- Light pages: shared content styling inside cards ---------- */
+.page-light main h3 { color: #1F2B2D; }
+.page-light .price-card > p a, .page-light .price-card li a { color: #0E7E7A; }
+.page-light .card { background: #F4F7F7; }
+.page-light .steps li::before { background: #15B5B0; }
+.page-light .guide-list a { border-top-color: #15B5B0; box-shadow: none; border: 1px solid #E3E9E9; border-top: 5px solid #15B5B0; }
+.page-light .guide-list strong { color: #1F2B2D; }
+.page-light .guide-meta { color: #5B6668; font-size: 14px; margin-bottom: 14px; }
+.page-light .guide-address { border-left-color: #15B5B0; }
+.price-card--sources h2 { font-size: clamp(18px, 2vw, 22px); }
+.price-card--sources ul { font-size: 15px; }
+.price-card--sources .guide-note { margin-top: 10px; }
+.side-text { margin: 0 0 6px; text-align: center; font-size: 15px; }
+.side-text a { color: #3D4749; font-weight: 600; }
+.page-hero--light.page-hero--slim { border-radius: 0; padding-bottom: 8px; }
+.page-light .dog-feed-head p, .page-light .dog-feed h2 { color: #1F2B2D; }
+.page-light .dog-feed-head h1 { color: #1F2B2D; }
+.page-light .price-card > :last-child { margin-bottom: 14px; }
+.page-light .price-card .guide-list a { color: #3D4749; }
+.page-light .guide-list .site { color: #0E7E7A; }

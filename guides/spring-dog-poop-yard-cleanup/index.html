@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,10 +81,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -98,60 +98,88 @@
     <p class="lede">A step-by-step spring thaw guide for Kansas yards.</p>
   </header>
 
-  <main>
-      <p class="guide-meta">Updated November 2026 &middot; By aroo, a locally owned Topeka dog poop cleanup service</p>
-    <section>
-      <p>Every Kansas winter, dog poop freezes and gets buried under snow, then shows up all at once when it melts. Here&rsquo;s how to get a yard full of dog poop back to clean.</p>
-    </section>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>Not up for it? aroo does <a href="/one-time-cleanup/">one-time yard cleanups</a> across Topeka, <a href="/lawrence/">Lawrence</a>, and nearby towns, and <a href="/pricing/">weekly service</a> keeps it from piling up again. <strong>First cleanup free with weekly signup.</strong></p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#when-to-do-it">When to do it</a></li>
+            <li><a href="#what-you-need">What you need</a></li>
+            <li><a href="#step-by-step">Step by step</a></li>
+            <li><a href="#common-questions">Common questions</a></li>
+          </ul>
+        </nav>
+      </aside>
 
-    <section>
-      <h2>When to do it</h2>
-      <p>Start as soon as the snow melts and the ground is soft enough to work. The longer waste sits in spring rain, the more it breaks apart and soaks into the lawn. Waiting until the grass is tall makes piles harder to find.</p>
-    </section>
+      <div class="price-cards">
+        <section class="price-card">
+          <p class="guide-meta">Updated November 2026 &middot; By aroo, a locally owned Topeka dog poop cleanup service</p>
+            <p>Every Kansas winter, dog poop freezes and gets buried under snow, then shows up all at once when it melts. Here&rsquo;s how to get a yard full of dog poop back to clean.</p>
+        </section>
 
-    <section>
-      <h2>What you need</h2>
-      <ul>
-        <li>A pooper scooper with a rake or spade (a shovel helps for heavy buildup)</li>
-        <li>Sturdy trash bags, or a bucket lined with a bag</li>
-        <li>Disposable or washable gloves</li>
-        <li>Shoes you can hose off</li>
-      </ul>
-    </section>
+        <section class="price-card" id="when-to-do-it">
+            <h2>When to do it</h2>
+            <p>Start as soon as the snow melts and the ground is soft enough to work. The longer waste sits in spring rain, the more it breaks apart and soaks into the lawn. Waiting until the grass is tall makes piles harder to find.</p>
+        </section>
 
-    <section>
-      <h2>Step by step</h2>
-      <ol class="steps">
-        <li><strong>Work in a grid.</strong> Walk the yard in rows, like mowing, so you don&rsquo;t miss spots. Start with the areas your dog uses most.</li>
-        <li><strong>Check the hiding spots.</strong> Fence lines, corners, under decks and bushes, and along the side of the house.</li>
-        <li><strong>Bag as you go.</strong> Don&rsquo;t overfill bags. Tie them tightly and put them in your trash bin with the lid closed.</li>
-        <li><strong>Make a second pass.</strong> After a day or two of melting or rain, more turns up. A quick second walk catches what was buried.</li>
-        <li><strong>Clean up yourself and your tools.</strong> Hose off the scooper and your shoes, and wash your hands well.</li>
-      </ol>
-    </section>
+        <section class="price-card" id="what-you-need">
+            <h2>What you need</h2>
+            <ul>
+              <li>A pooper scooper with a rake or spade (a shovel helps for heavy buildup)</li>
+              <li>Sturdy trash bags, or a bucket lined with a bag</li>
+              <li>Disposable or washable gloves</li>
+              <li>Shoes you can hose off</li>
+            </ul>
+        </section>
 
-    <section class="faq-list">
-      <h2>Common questions</h2>
-      <h3>Can I put dog poop in compost or yard waste?</h3>
-      <p>No. Dog poop can carry parasites like roundworm, so keep it out of compost and yard-waste bins. Bag it and put it in the trash.</p>
-      <h3>Should I mow over it to break it up?</h3>
-      <p>No. Mowing spreads waste across the lawn and onto your mower, and the parasite eggs stay in the grass.</p>
-      <h3>How do I keep it from happening next winter?</h3>
-      <p>Keep picking up through the winter whenever you can, even if it&rsquo;s just near the door. Weekly service year-round means there&rsquo;s nothing waiting for you in spring.</p>
-    </section>
+        <section class="price-card" id="step-by-step">
+            <h2>Step by step</h2>
+            <ol class="steps">
+              <li><strong>Work in a grid.</strong> Walk the yard in rows, like mowing, so you don&rsquo;t miss spots. Start with the areas your dog uses most.</li>
+              <li><strong>Check the hiding spots.</strong> Fence lines, corners, under decks and bushes, and along the side of the house.</li>
+              <li><strong>Bag as you go.</strong> Don&rsquo;t overfill bags. Tie them tightly and put them in your trash bin with the lid closed.</li>
+              <li><strong>Make a second pass.</strong> After a day or two of melting or rain, more turns up. A quick second walk catches what was buried.</li>
+              <li><strong>Clean up yourself and your tools.</strong> Hose off the scooper and your shoes, and wash your hands well.</li>
+            </ol>
+        </section>
 
-    <aside class="guide-cta" aria-label="About aroo">
-      <p>Not up for it? aroo does <a href="/one-time-cleanup/">one-time yard cleanups</a> across Topeka, <a href="/lawrence/">Lawrence</a>, and nearby towns, and <a href="/pricing/">weekly service</a> keeps it from piling up again. <strong>First cleanup free with weekly signup.</strong></p>
-      <a class="button" href="/#request">Free Quote</a>
-    </aside>
-    <section class="guide-sources">
+        <section class="price-card" id="common-questions">
+          <h2>Common questions</h2>
+          <details class="pq">
+            <summary><h3>Can I put dog poop in compost or yard waste?</h3></summary>
+            <div class="pq-body">
+            <p>No. Dog poop can carry parasites like roundworm, so keep it out of compost and yard-waste bins. Bag it and put it in the trash.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Should I mow over it to break it up?</h3></summary>
+            <div class="pq-body">
+            <p>No. Mowing spreads waste across the lawn and onto your mower, and the parasite eggs stay in the grass.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>How do I keep it from happening next winter?</h3></summary>
+            <div class="pq-body">
+            <p>Keep picking up through the winter whenever you can, even if it&rsquo;s just near the door. Weekly service year-round means there&rsquo;s nothing waiting for you in spring.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="price-card price-card--sources">
       <h2>Sources</h2>
-      <ul><li><a href="https://www.cdc.gov/toxocariasis/spreads/" target="_blank" rel="noopener">CDC: How Toxocariasis Spreads</a></li><li><a href="https://cfpub.epa.gov/npstbx/files/Pet%20care%20fact%20sheet.pdf" target="_blank" rel="noopener">EPA Nonpoint Source Outreach Toolbox: Pet Care Fact Sheet</a></li></ul>
-    </section>
-
+            <ul><li><a href="https://www.cdc.gov/toxocariasis/spreads/" target="_blank" rel="noopener">CDC: How Toxocariasis Spreads</a></li><li><a href="https://cfpub.epa.gov/npstbx/files/Pet%20care%20fact%20sheet.pdf" target="_blank" rel="noopener">EPA Nonpoint Source Outreach Toolbox: Pet Care Fact Sheet</a></li></ul>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready for a cleaner yard?</h2>
     <p>First cleanup free with weekly signup.</p>
     <a class="button" href="/#request">Free Quote</a>

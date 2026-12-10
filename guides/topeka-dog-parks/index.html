@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,10 +81,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -98,69 +98,98 @@
     <p class="lede">Where your dog can run off leash in Topeka, with hours, amenities, and tips.</p>
   </header>
 
-  <main>
-      <p class="guide-meta">Updated November 2026 &middot; By aroo, a locally owned Topeka dog poop cleanup service</p>
-    <section>
-      <p>Topeka has two public, fenced off-leash dog areas, both run by Shawnee County Parks + Recreation: <strong>Hill&rsquo;s Bark Park</strong> at Gage Park and the <strong>off-leash dog area at Lake Shawnee</strong>. Here&rsquo;s what to know before you go.</p>
-    </section>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>After the dog park, come home to a clean yard. aroo&rsquo;s <a href="/">dog poop pickup in Topeka</a> cleans your yard every week, so your dog&rsquo;s favorite spot stays clean. <strong>First cleanup free with weekly signup.</strong></p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#hill-s-bark-park-gage-park">Hill&rsquo;s Bark Park (Gage Park)</a></li>
+            <li><a href="#lake-shawnee-off-leash-dog-area">Lake Shawnee off-leash dog area</a></li>
+            <li><a href="#leash-rules-outside-the-dog-parks">Leash rules outside the dog parks</a></li>
+            <li><a href="#private-dog-yards-you-can-rent">Private dog yards you can rent</a></li>
+            <li><a href="#dog-park-tips">Dog park tips</a></li>
+          </ul>
+        </nav>
+      </aside>
 
-    <section>
-      <h2>Hill&rsquo;s Bark Park (Gage Park)</h2>
-      <ul>
-        <li><strong>Where:</strong> SW 10th &amp; Gage Blvd, Topeka, KS 66606, at the southeast corner of Gage Park. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hill%27s+Bark+Park+Topeka+KS" target="_blank" rel="noopener">Map</a></li>
-        <li><strong>Hours:</strong> 6 a.m. to 11 p.m., per Shawnee County Parks + Recreation</li>
-        <li><strong>Cost:</strong> Free</li>
-        <li><strong>Fenced:</strong> Yes, fully fenced with double-gated entrances</li>
-        <li><strong>Small and large dogs:</strong> Separate areas for each</li>
-        <li><strong>Amenities:</strong> Water stations for people and dogs, an open-air shelter, lighting for evening visits, benches and picnic tables, dog toy boxes, waste bag stations, trash cans, and a paved parking lot</li>
-      </ul>
-      <p>Hill&rsquo;s Pet Nutrition funded an expansion that doubled the park&rsquo;s size. It&rsquo;s the best pick if you have a small dog who&rsquo;d rather not mix with the big ones, or if you want to go after work, since it&rsquo;s lit at night.</p>
-    </section>
+      <div class="price-cards">
+        <section class="price-card">
+          <p class="guide-meta">Updated November 2026 &middot; By aroo, a locally owned Topeka dog poop cleanup service</p>
+            <p>Topeka has two public, fenced off-leash dog areas, both run by Shawnee County Parks + Recreation: <strong>Hill&rsquo;s Bark Park</strong> at Gage Park and the <strong>off-leash dog area at Lake Shawnee</strong>. Here&rsquo;s what to know before you go.</p>
+        </section>
 
-    <section>
-      <h2>Lake Shawnee off-leash dog area</h2>
-      <ul>
-        <li><strong>Where:</strong> Inside Lake Shawnee park in southeast Topeka (66605). <a href="https://www.google.com/maps/search/?api=1&amp;query=Lake+Shawnee+off+leash+dog+area+Topeka+KS" target="_blank" rel="noopener">Map</a></li>
-        <li><strong>Fenced:</strong> Yes. Dogs may be off leash inside the fenced area. Visitors mention picnic tables, shade, and a dog water fountain, and there&rsquo;s one waste bag dispenser at the entrance, so bring extra bags.</li>
-        <li><strong>Everywhere else at Lake Shawnee:</strong> Keep your dog leashed and pick up after them.</li>
-        <li><strong>Hours:</strong> Shawnee County Parks doesn&rsquo;t list separate hours for this area online. Call the parks office at <a href="tel:+17852516800">(785) 251-6800</a> if you&rsquo;re planning an early or late visit.</li>
-      </ul>
-      <p>Lake Shawnee is a good choice if you want to pair dog-park time with a walk around the lake (on leash).</p>
-    </section>
+        <section class="price-card" id="hill-s-bark-park-gage-park">
+            <h2>Hill&rsquo;s Bark Park (Gage Park)</h2>
+            <ul>
+              <li><strong>Where:</strong> SW 10th &amp; Gage Blvd, Topeka, KS 66606, at the southeast corner of Gage Park. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hill%27s+Bark+Park+Topeka+KS" target="_blank" rel="noopener">Map</a></li>
+              <li><strong>Hours:</strong> 6 a.m. to 11 p.m., per Shawnee County Parks + Recreation</li>
+              <li><strong>Cost:</strong> Free</li>
+              <li><strong>Fenced:</strong> Yes, fully fenced with double-gated entrances</li>
+              <li><strong>Small and large dogs:</strong> Separate areas for each</li>
+              <li><strong>Amenities:</strong> Water stations for people and dogs, an open-air shelter, lighting for evening visits, benches and picnic tables, dog toy boxes, waste bag stations, trash cans, and a paved parking lot</li>
+            </ul>
+            <p>Hill&rsquo;s Pet Nutrition funded an expansion that doubled the park&rsquo;s size. It&rsquo;s the best pick if you have a small dog who&rsquo;d rather not mix with the big ones, or if you want to go after work, since it&rsquo;s lit at night.</p>
+        </section>
 
-    <section>
-      <h2>Leash rules outside the dog parks</h2>
-      <p>The Topeka Police Department&rsquo;s animal control officers enforce the city&rsquo;s leash law, so plan on keeping your dog leashed everywhere except a designated off-leash area or your own fenced yard. See our <a href="/guides/topeka-pet-license/">Topeka pet license guide</a> for the license and rabies tag your dog needs to wear.</p>
-    </section>
+        <section class="price-card" id="lake-shawnee-off-leash-dog-area">
+            <h2>Lake Shawnee off-leash dog area</h2>
+            <ul>
+              <li><strong>Where:</strong> Inside Lake Shawnee park in southeast Topeka (66605). <a href="https://www.google.com/maps/search/?api=1&amp;query=Lake+Shawnee+off+leash+dog+area+Topeka+KS" target="_blank" rel="noopener">Map</a></li>
+              <li><strong>Fenced:</strong> Yes. Dogs may be off leash inside the fenced area. Visitors mention picnic tables, shade, and a dog water fountain, and there&rsquo;s one waste bag dispenser at the entrance, so bring extra bags.</li>
+              <li><strong>Everywhere else at Lake Shawnee:</strong> Keep your dog leashed and pick up after them.</li>
+              <li><strong>Hours:</strong> Shawnee County Parks doesn&rsquo;t list separate hours for this area online. Call the parks office at <a href="tel:+17852516800">(785) 251-6800</a> if you&rsquo;re planning an early or late visit.</li>
+            </ul>
+            <p>Lake Shawnee is a good choice if you want to pair dog-park time with a walk around the lake (on leash).</p>
+        </section>
 
-    <section>
-      <h2>Private dog yards you can rent</h2>
-      <p>If your dog doesn&rsquo;t do well around other dogs, apps like <a href="https://www.sniffspot.com/listings/topeka-ks" target="_blank" rel="noopener">Sniffspot</a> let you book a private yard or field near Topeka by the hour, so your dog can run off leash with no one else around.</p>
-    </section>
+        <section class="price-card" id="leash-rules-outside-the-dog-parks">
+            <h2>Leash rules outside the dog parks</h2>
+            <p>The Topeka Police Department&rsquo;s animal control officers enforce the city&rsquo;s leash law, so plan on keeping your dog leashed everywhere except a designated off-leash area or your own fenced yard. See our <a href="/guides/topeka-pet-license/">Topeka pet license guide</a> for the license and rabies tag your dog needs to wear.</p>
+        </section>
 
-    <section class="faq-list">
-      <h2>Dog park tips</h2>
-      <h3>What should I bring?</h3>
-      <p>A leash for the walk in, waste bags (stations can run out), water on hot days, and your dog&rsquo;s license and rabies tags on their collar. Check for ticks when you get home. See <a href="/guides/ticks-in-kansas-dogs/">ticks in Kansas</a>.</p>
-      <h3>Is my dog ready for a dog park?</h3>
-      <p>Dog parks work best for dogs that are fully vaccinated, come when called, and enjoy other dogs. Puppies should wait until their vet says their vaccine series is complete.</p>
-      <h3>Why does picking up matter so much at a dog park?</h3>
-      <p>The CDC notes that roundworm eggs from dog poop can survive in soil for months or even years, so one forgotten pile can affect the next dogs and kids who come through. Pick up right away, every time. The same goes for your own yard: see <a href="/guides/how-often-to-pick-up-dog-poop/">how often to pick up dog poop</a>.</p>
-    </section>
+        <section class="price-card" id="private-dog-yards-you-can-rent">
+            <h2>Private dog yards you can rent</h2>
+            <p>If your dog doesn&rsquo;t do well around other dogs, apps like <a href="https://www.sniffspot.com/listings/topeka-ks" target="_blank" rel="noopener">Sniffspot</a> let you book a private yard or field near Topeka by the hour, so your dog can run off leash with no one else around.</p>
+        </section>
 
-    <aside class="guide-cta" aria-label="About aroo">
-      <p>After the dog park, come home to a clean yard. aroo&rsquo;s <a href="/">dog poop pickup in Topeka</a> cleans your yard every week, so your dog&rsquo;s favorite spot stays clean. <strong>First cleanup free with weekly signup.</strong></p>
-      <a class="button" href="/#request">Free Quote</a>
-    </aside>
-    <section class="guide-sources">
+        <section class="price-card" id="dog-park-tips">
+          <h2>Dog park tips</h2>
+          <details class="pq">
+            <summary><h3>What should I bring?</h3></summary>
+            <div class="pq-body">
+            <p>A leash for the walk in, waste bags (stations can run out), water on hot days, and your dog&rsquo;s license and rabies tags on their collar. Check for ticks when you get home. See <a href="/guides/ticks-in-kansas-dogs/">ticks in Kansas</a>.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Is my dog ready for a dog park?</h3></summary>
+            <div class="pq-body">
+            <p>Dog parks work best for dogs that are fully vaccinated, come when called, and enjoy other dogs. Puppies should wait until their vet says their vaccine series is complete.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Why does picking up matter so much at a dog park?</h3></summary>
+            <div class="pq-body">
+            <p>The CDC notes that roundworm eggs from dog poop can survive in soil for months or even years, so one forgotten pile can affect the next dogs and kids who come through. Pick up right away, every time. The same goes for your own yard: see <a href="/guides/how-often-to-pick-up-dog-poop/">how often to pick up dog poop</a>.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="price-card price-card--sources">
       <h2>Sources</h2>
-      <ul><li><a href="https://parks.snco.gov/Facilities/Facility/Details/110" target="_blank" rel="noopener">Shawnee County Parks + Recreation: Hill’s Bark Park</a></li><li><a href="https://online.flippingbook.com/view/1005726305/25" target="_blank" rel="noopener">Shawnee County Parks + Recreation: The Guide (Lake Shawnee off-leash dog area)</a></li><li><a href="https://www.barkparkfinder.com/?p=13938" target="_blank" rel="noopener">Bark Park Finder: Shawnee Lake Off-Leash Dog Area (third-party listing)</a></li><li><a href="https://www.cdc.gov/toxocariasis/spreads/" target="_blank" rel="noopener">CDC: How Toxocariasis Spreads</a></li></ul>
-    </section>
-    <p class="guide-note">aroo isn&rsquo;t affiliated with Shawnee County Parks + Recreation, Hill&rsquo;s, or Sniffspot. Details can change, so check with the parks office before you go.</p>
-
+            <ul><li><a href="https://parks.snco.gov/Facilities/Facility/Details/110" target="_blank" rel="noopener">Shawnee County Parks + Recreation: Hill’s Bark Park</a></li><li><a href="https://online.flippingbook.com/view/1005726305/25" target="_blank" rel="noopener">Shawnee County Parks + Recreation: The Guide (Lake Shawnee off-leash dog area)</a></li><li><a href="https://www.barkparkfinder.com/?p=13938" target="_blank" rel="noopener">Bark Park Finder: Shawnee Lake Off-Leash Dog Area (third-party listing)</a></li><li><a href="https://www.cdc.gov/toxocariasis/spreads/" target="_blank" rel="noopener">CDC: How Toxocariasis Spreads</a></li></ul>
+          <p class="guide-note">aroo isn&rsquo;t affiliated with Shawnee County Parks + Recreation, Hill&rsquo;s, or Sniffspot. Details can change, so check with the parks office before you go.</p>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready for a cleaner yard?</h2>
     <p>First cleanup free with weekly signup.</p>
     <a class="button" href="/#request">Free Quote</a>

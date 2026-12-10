@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,10 +44,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -62,30 +62,43 @@
     <span class="price-tag">First cleanup free with weekly signup</span>
   </header>
 
-  <main>
-    <section>
-      <h2>Three easy steps</h2>
-      <ol class="steps">
-        <li><strong>Request your quote.</strong> Tell us about your yard and dogs.</li>
-        <li><strong>Choose your service.</strong> Select a cleanup schedule that works for you.</li>
-        <li><strong>Enjoy your yard.</strong> We handle the dirty work so you can enjoy more time outside.</li>
-      </ol>
-    </section>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>Tell us about your yard. It takes under a minute.</p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+          <p class="side-text"><a href="sms:+17856008801?&amp;body=DOG">or text DOG to (785) 600-8801</a></p>
+        </section>
+      </aside>
 
-    <section>
-      <h2>Why choose aroo?</h2>
-      <p>What you can count on from us, every visit.</p>
-      <div class="cards">
-        <div class="card"><h3>Reliable, scheduled cleanups</h3><p>We set your service day together and show up for it. If weather moves a visit, we&rsquo;ll let you know, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p></div>
-        <div class="card"><h3>Clear communication</h3><p>Your price, service day, and scope are confirmed before we start, and we&rsquo;ll keep you in the loop if anything needs to change.</p></div>
-        <div class="card"><h3>Respect for your yard &amp; gates</h3><p>We only work in the areas we agree on, treat your gate and your pets with care, and never need to come inside your home.</p></div>
-        <div class="card"><h3>Friendly &amp; locally owned</h3><p>We&rsquo;re your neighbors in Topeka, offering simple service with a personal touch. And yes, we want to know your dog&rsquo;s name.</p></div>
+      <div class="price-cards">
+        <section class="price-card" id="three-easy-steps">
+            <h2>Three easy steps</h2>
+            <ol class="steps">
+              <li><strong>Request your quote.</strong> Tell us about your yard and dogs.</li>
+              <li><strong>Choose your service.</strong> Select a cleanup schedule that works for you.</li>
+              <li><strong>Enjoy your yard.</strong> We handle the dirty work so you can enjoy more time outside.</li>
+            </ol>
+        </section>
+
+        <section class="price-card" id="why-choose-aroo">
+            <h2>Why choose aroo?</h2>
+            <p>What you can count on from us, every visit.</p>
+            <div class="cards">
+              <div class="card"><h3>Reliable, scheduled cleanups</h3><p>We set your service day together and show up for it. If weather moves a visit, we&rsquo;ll let you know, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p></div>
+              <div class="card"><h3>Clear communication</h3><p>Your price, service day, and scope are confirmed before we start, and we&rsquo;ll keep you in the loop if anything needs to change.</p></div>
+              <div class="card"><h3>Respect for your yard &amp; gates</h3><p>We only work in the areas we agree on, treat your gate and your pets with care, and never need to come inside your home.</p></div>
+              <div class="card"><h3>Friendly &amp; locally owned</h3><p>We&rsquo;re your neighbors in Topeka, offering simple service with a personal touch. And yes, we want to know your dog&rsquo;s name.</p></div>
+            </div>
+            <p style="margin-top:18px">See <a href="/pricing/">pricing</a>, our <a href="/service-area/">service area</a>, or <a href="/#faq">common questions</a>.</p>
+        </section>
       </div>
-      <p style="margin-top:18px">See <a href="/pricing/">pricing</a>, our <a href="/service-area/">service area</a>, or <a href="/#faq">common questions</a>.</p>
-    </section>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready for a cleaner yard?</h2>
     <p>It takes under a minute. No account needed.</p>
     <a class="button" href="/#request">Request service</a>

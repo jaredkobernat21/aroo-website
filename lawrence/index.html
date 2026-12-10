@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,10 +57,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -75,63 +75,102 @@
     <span class="price-tag">Starting at $14.99</span>
   </header>
 
-  <main>
-    <section>
-      <h2>Your yard, handled</h2>
-      <p>Between KU games, work, and everything else, scooping the yard is easy to put off. aroo takes it off your list. We come to your Lawrence home on a set service day, clean up the dog waste in the areas we agree on, and leave your yard ready for your dogs and your family.</p>
-      <p>You don&rsquo;t need to be home, and we never need to come inside.</p>
-    </section>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>Tell us about your yard. It takes under a minute.</p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+          <p class="side-text"><a href="sms:+17856008801?&amp;body=DOG">or text DOG to (785) 600-8801</a></p>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#your-yard-handled">Your yard, handled</a></li>
+            <li><a href="#services-in-lawrence">Services in Lawrence</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#lawrence-questions">Lawrence questions</a></li>
+            <li><a href="#lawrence-dog-guides">Lawrence dog guides</a></li>
+          </ul>
+        </nav>
+      </aside>
 
-    <section>
-      <h2>Services in Lawrence</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Weekly service</h3>
-          <p>Recurring dog poop pickup on a service day we set together. Your first scoop is free, then billed monthly by autopay. No contracts.</p>
-        </div>
-        <div class="card">
-          <h3>One-time cleanup</h3>
-          <p>A single visit to get the yard back in shape, for spring thaw, a party, or a move. Invoiced after the job with a photo of the finished yard. <a href="/one-time-cleanup/">More on one-time cleanups</a>.</p>
-        </div>
+      <div class="price-cards">
+        <section class="price-card" id="your-yard-handled">
+            <h2>Your yard, handled</h2>
+            <p>Between KU games, work, and everything else, scooping the yard is easy to put off. aroo takes it off your list. We come to your Lawrence home on a set service day, clean up the dog waste in the areas we agree on, and leave your yard ready for your dogs and your family.</p>
+            <p>You don&rsquo;t need to be home, and we never need to come inside.</p>
+        </section>
+
+        <section class="price-card" id="services-in-lawrence">
+            <h2>Services in Lawrence</h2>
+            <div class="cards">
+              <div class="card">
+                <h3>Weekly service</h3>
+                <p>Recurring dog poop pickup on a service day we set together. Your first scoop is free, then billed monthly by autopay. No contracts.</p>
+              </div>
+              <div class="card">
+                <h3>One-time cleanup</h3>
+                <p>A single visit to get the yard back in shape, for spring thaw, a party, or a move. Invoiced after the job with a photo of the finished yard. <a href="/one-time-cleanup/">More on one-time cleanups</a>.</p>
+              </div>
+            </div>
+            <p style="margin-top:18px">Pricing depends on number of dogs and cleanup frequency. See <a href="/pricing/">pricing</a> for the details. Managing an apartment community or HOA in Lawrence? See <a href="/commercial/">commercial service</a>.</p>
+        </section>
+
+        <section class="price-card" id="how-it-works">
+            <h2>How it works</h2>
+            <ol class="steps">
+              <li><strong>Tell us about your yard.</strong> Share your address, number of dogs, and the service you want.</li>
+              <li><strong>We handle the dirty work.</strong> We show up on your service day and clean up the dog waste.</li>
+              <li><strong>Enjoy your yard.</strong> Less time scooping, more time with your dogs.</li>
+            </ol>
+        </section>
+
+        <section class="price-card" id="lawrence-questions">
+          <h2>Lawrence questions</h2>
+          <details class="pq">
+            <summary><h3>Do you serve all of Lawrence?</h3></summary>
+            <div class="pq-body">
+            <p>We serve Lawrence homes (ZIP codes 66044, 66046, 66047, and 66049) and nearby towns like Perry. Send a request with your ZIP code, or text DOG to <a href="sms:+17856008801?&amp;body=DOG">(785) 600-8801</a>, and we&rsquo;ll confirm we can reach you.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>What happens to the waste?</h3></summary>
+            <div class="pq-body">
+            <p>Your choice. We can bag it and leave it in your trash bin, or haul it away.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>Can my dogs be out during service?</h3></summary>
+            <div class="pq-body">
+            <p>We&rsquo;d love to meet them on the first visit. After that, we ask that dogs be secured during service unless we&rsquo;ve agreed on something else.</p>
+            </div>
+          </details>
+          <details class="pq">
+            <summary><h3>What if the weather is bad?</h3></summary>
+            <div class="pq-body">
+            <p>We&rsquo;ll let you know and reschedule when we can. You&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
+            <p>More answers are on our <a href="/#faq">main FAQ</a>. We also serve <a href="/">Topeka</a> and <a href="/service-area/">nearby towns</a>.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="price-card" id="lawrence-dog-guides">
+            <h2>Lawrence dog guides</h2>
+            <p>Free local guides for Lawrence dog owners:</p>
+            <ul>
+              <li><a href="/guides/lawrence-dog-parks/">Lawrence dog parks</a>: Mutt Run, Riverfront Park, and the off-leash rules</li>
+              <li><a href="/guides/lawrence-dog-laws/">Lawrence dog laws</a>: rabies tags, the leash law, poop pickup, and pet limits</li>
+              <li><a href="/guides/lost-dog-lawrence/">Lost or found a dog in Lawrence</a>: who to call and how long strays are held</li>
+              <li><a href="/guides/emergency-vet-lawrence/">Emergency vets near Lawrence</a>: after-hours urgent care and 24-hour hospitals</li>
+            </ul>
+        </section>
       </div>
-      <p style="margin-top:18px">Pricing depends on number of dogs and cleanup frequency. See <a href="/pricing/">pricing</a> for the details. Managing an apartment community or HOA in Lawrence? See <a href="/commercial/">commercial service</a>.</p>
-    </section>
-
-    <section>
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>Tell us about your yard.</strong> Share your address, number of dogs, and the service you want.</li>
-        <li><strong>We handle the dirty work.</strong> We show up on your service day and clean up the dog waste.</li>
-        <li><strong>Enjoy your yard.</strong> Less time scooping, more time with your dogs.</li>
-      </ol>
-    </section>
-
-    <section class="faq-list">
-      <h2>Lawrence questions</h2>
-      <h3>Do you serve all of Lawrence?</h3>
-      <p>We serve Lawrence homes (ZIP codes 66044, 66046, 66047, and 66049) and nearby towns like Perry. Send a request with your ZIP code, or text DOG to <a href="sms:+17856008801?&amp;body=DOG">(785) 600-8801</a>, and we&rsquo;ll confirm we can reach you.</p>
-      <h3>What happens to the waste?</h3>
-      <p>Your choice. We can bag it and leave it in your trash bin, or haul it away.</p>
-      <h3>Can my dogs be out during service?</h3>
-      <p>We&rsquo;d love to meet them on the first visit. After that, we ask that dogs be secured during service unless we&rsquo;ve agreed on something else.</p>
-      <h3>What if the weather is bad?</h3>
-      <p>We&rsquo;ll let you know and reschedule when we can. You&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
-      <p>More answers are on our <a href="/#faq">main FAQ</a>. We also serve <a href="/">Topeka</a> and <a href="/service-area/">nearby towns</a>.</p>
-    </section>
-
-    <section>
-      <h2>Lawrence dog guides</h2>
-      <p>Free local guides for Lawrence dog owners:</p>
-      <ul>
-        <li><a href="/guides/lawrence-dog-parks/">Lawrence dog parks</a>: Mutt Run, Riverfront Park, and the off-leash rules</li>
-        <li><a href="/guides/lawrence-dog-laws/">Lawrence dog laws</a>: rabies tags, the leash law, poop pickup, and pet limits</li>
-        <li><a href="/guides/lost-dog-lawrence/">Lost or found a dog in Lawrence</a>: who to call and how long strays are held</li>
-        <li><a href="/guides/emergency-vet-lawrence/">Emergency vets near Lawrence</a>: after-hours urgent care and 24-hour hospitals</li>
-      </ul>
-    </section>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready for a cleaner yard?</h2>
     <p>It takes under a minute. No account needed.</p>
     <a class="button" href="/#request">Request service</a>

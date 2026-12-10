@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=22">
+  <link rel="stylesheet" href="/assets/pages.css?v=24">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -165,10 +165,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
@@ -183,92 +183,105 @@
     <span class="price-tag">Starting at $14.99</span>
   </header>
 
-  <main>
-    <section>
-      <h2>Towns we serve</h2>
-      <p>aroo is locally owned and based in Topeka. We serve homes across Shawnee County and into Douglas, Jefferson, Jackson, Wabaunsee, and Pottawatomie counties, and we&rsquo;ve recently started serving Emporia in Lyon County. Not sure if your address is covered? Send a request with your address, and we&rsquo;ll confirm before anything is scheduled.</p>
-      <div class="towns">
-      <div class="town" id="topeka">
-        <h3>Dog poop pickup in Topeka, KS</h3>
-        <p>Our home base. Weekly and one-time dog poop pickup across the city. Weekly service and one-time cleanups, starting at $14.99. <a href="/">More about Topeka service</a>.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66603–66619</p>
-      </div>
-      <div class="town" id="lawrence">
-        <h3>Dog poop pickup in Lawrence, KS</h3>
-        <p>East of Topeka on I-70 and K-10. Weekly service and one-time cleanups, starting at $14.99. <a href="/lawrence/">More about Lawrence service</a>.</p>
-        <p class="town-meta">Douglas County &middot; ZIP 66044, 66046, 66047, 66049</p>
-      </div>
-      <div class="town" id="emporia">
-        <h3>Dog poop pickup in Emporia, KS</h3>
-        <p>Southwest of Topeka on I-35 and US-50, home of Emporia State. Now serving Emporia with weekly service and one-time cleanups, starting at $14.99. <a href="/emporia/">More about Emporia service</a>.</p>
-        <p class="town-meta">Lyon County &middot; ZIP 66801</p>
-      </div>
-      <div class="town" id="silver-lake">
-        <h3>Dog poop pickup in Silver Lake, KS</h3>
-        <p>West of Topeka along US-24. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66539</p>
-      </div>
-      <div class="town" id="rossville">
-        <h3>Dog poop pickup in Rossville, KS</h3>
-        <p>West of Silver Lake on US-24. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66533</p>
-      </div>
-      <div class="town" id="st-marys">
-        <h3>Dog poop pickup in St. Marys, KS</h3>
-        <p>Farther west on US-24, past Rossville. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Pottawatomie County &middot; ZIP 66536</p>
-      </div>
-      <div class="town" id="auburn">
-        <h3>Dog poop pickup in Auburn, KS</h3>
-        <p>Southwest of Topeka. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66402</p>
-      </div>
-      <div class="town" id="maple-hill">
-        <h3>Dog poop pickup in Maple Hill, KS</h3>
-        <p>West of Topeka, just off I-70. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Wabaunsee County &middot; ZIP 66507</p>
-      </div>
-      <div class="town" id="wakarusa">
-        <h3>Dog poop pickup in Wakarusa, KS</h3>
-        <p>South of Topeka on US-75. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66546</p>
-      </div>
-      <div class="town" id="tecumseh">
-        <h3>Dog poop pickup in Tecumseh, KS</h3>
-        <p>Just east of Topeka. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Shawnee County &middot; ZIP 66542</p>
-      </div>
-      <div class="town" id="perry">
-        <h3>Dog poop pickup in Perry, KS</h3>
-        <p>Between Topeka and Lawrence on US-24, near Perry Lake. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Jefferson County &middot; ZIP 66073</p>
-      </div>
-      <div class="town" id="meriden">
-        <h3>Dog poop pickup in Meriden, KS</h3>
-        <p>Northeast of Topeka on K-4. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Jefferson County &middot; ZIP 66512</p>
-      </div>
-      <div class="town" id="hoyt">
-        <h3>Dog poop pickup in Hoyt, KS</h3>
-        <p>North of Topeka on US-75. Weekly service and one-time cleanups, starting at $14.99.</p>
-        <p class="town-meta">Jackson County &middot; ZIP 66440</p>
-      </div>
-      </div>
-    </section>
+  <main class="price-main">
+    <div class="price-layout price-layout--side-last">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" aria-label="Free quote">
+          <h2>Free quote</h2>
+          <p>Tell us about your yard. It takes under a minute.</p>
+          <a class="price-btn" href="/#request">Get a free quote</a>
+          <p class="side-text"><a href="sms:+17856008801?&amp;body=DOG">or text DOG to (785) 600-8801</a></p>
+        </section>
+      </aside>
 
-    <section>
-      <h2>Same service in every town</h2>
-      <ul>
-        <li><strong>Weekly service</strong> on a service day we set together. First scoop free, then billed monthly by autopay. No contracts.</li>
-        <li><strong><a href="/one-time-cleanup/">One-time cleanups</a></strong> for spring thaw, parties, moves, or a yard that got away from you.</li>
-        <li>Pricing depends on number of dogs and cleanup frequency. <a href="/pricing/">See pricing</a>.</li>
-        <li>You don&rsquo;t need to be home, and we never come inside.</li>
-        <li>Apartment communities and HOAs: see <a href="/commercial/">commercial service</a>.</li>
-      </ul>
-    </section>
+      <div class="price-cards">
+        <section class="price-card" id="towns-we-serve">
+            <h2>Towns we serve</h2>
+            <p>aroo is locally owned and based in Topeka. We serve homes across Shawnee County and into Douglas, Jefferson, Jackson, Wabaunsee, and Pottawatomie counties, and we&rsquo;ve recently started serving Emporia in Lyon County. Not sure if your address is covered? Send a request with your address, and we&rsquo;ll confirm before anything is scheduled.</p>
+            <div class="towns">
+            <div class="town" id="topeka">
+              <h3>Dog poop pickup in Topeka, KS</h3>
+              <p>Our home base. Weekly and one-time dog poop pickup across the city. Weekly service and one-time cleanups, starting at $14.99. <a href="/">More about Topeka service</a>.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66603–66619</p>
+            </div>
+            <div class="town" id="lawrence">
+              <h3>Dog poop pickup in Lawrence, KS</h3>
+              <p>East of Topeka on I-70 and K-10. Weekly service and one-time cleanups, starting at $14.99. <a href="/lawrence/">More about Lawrence service</a>.</p>
+              <p class="town-meta">Douglas County &middot; ZIP 66044, 66046, 66047, 66049</p>
+            </div>
+            <div class="town" id="emporia">
+              <h3>Dog poop pickup in Emporia, KS</h3>
+              <p>Southwest of Topeka on I-35 and US-50, home of Emporia State. Now serving Emporia with weekly service and one-time cleanups, starting at $14.99. <a href="/emporia/">More about Emporia service</a>.</p>
+              <p class="town-meta">Lyon County &middot; ZIP 66801</p>
+            </div>
+            <div class="town" id="silver-lake">
+              <h3>Dog poop pickup in Silver Lake, KS</h3>
+              <p>West of Topeka along US-24. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66539</p>
+            </div>
+            <div class="town" id="rossville">
+              <h3>Dog poop pickup in Rossville, KS</h3>
+              <p>West of Silver Lake on US-24. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66533</p>
+            </div>
+            <div class="town" id="st-marys">
+              <h3>Dog poop pickup in St. Marys, KS</h3>
+              <p>Farther west on US-24, past Rossville. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Pottawatomie County &middot; ZIP 66536</p>
+            </div>
+            <div class="town" id="auburn">
+              <h3>Dog poop pickup in Auburn, KS</h3>
+              <p>Southwest of Topeka. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66402</p>
+            </div>
+            <div class="town" id="maple-hill">
+              <h3>Dog poop pickup in Maple Hill, KS</h3>
+              <p>West of Topeka, just off I-70. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Wabaunsee County &middot; ZIP 66507</p>
+            </div>
+            <div class="town" id="wakarusa">
+              <h3>Dog poop pickup in Wakarusa, KS</h3>
+              <p>South of Topeka on US-75. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66546</p>
+            </div>
+            <div class="town" id="tecumseh">
+              <h3>Dog poop pickup in Tecumseh, KS</h3>
+              <p>Just east of Topeka. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Shawnee County &middot; ZIP 66542</p>
+            </div>
+            <div class="town" id="perry">
+              <h3>Dog poop pickup in Perry, KS</h3>
+              <p>Between Topeka and Lawrence on US-24, near Perry Lake. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Jefferson County &middot; ZIP 66073</p>
+            </div>
+            <div class="town" id="meriden">
+              <h3>Dog poop pickup in Meriden, KS</h3>
+              <p>Northeast of Topeka on K-4. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Jefferson County &middot; ZIP 66512</p>
+            </div>
+            <div class="town" id="hoyt">
+              <h3>Dog poop pickup in Hoyt, KS</h3>
+              <p>North of Topeka on US-75. Weekly service and one-time cleanups, starting at $14.99.</p>
+              <p class="town-meta">Jackson County &middot; ZIP 66440</p>
+            </div>
+            </div>
+        </section>
+
+        <section class="price-card" id="same-service-in-every-town">
+            <h2>Same service in every town</h2>
+            <ul>
+              <li><strong>Weekly service</strong> on a service day we set together. First scoop free, then billed monthly by autopay. No contracts.</li>
+              <li><strong><a href="/one-time-cleanup/">One-time cleanups</a></strong> for spring thaw, parties, moves, or a yard that got away from you.</li>
+              <li>Pricing depends on number of dogs and cleanup frequency. <a href="/pricing/">See pricing</a>.</li>
+              <li>You don&rsquo;t need to be home, and we never come inside.</li>
+              <li>Apartment communities and HOAs: see <a href="/commercial/">commercial service</a>.</li>
+            </ul>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <section class="cta" aria-labelledby="cta-title">
+  <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready for a cleaner yard?</h2>
     <p>It takes under a minute. No account needed.</p>
     <a class="button" href="/#request">Request service</a>
