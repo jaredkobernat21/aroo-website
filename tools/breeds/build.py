@@ -345,8 +345,25 @@ def directory(breeds):
     return "".join(h)
 
 
+def home_cards(breeds):
+    """Fill the Understand Your Dog preview on the home page (between the breeds markers)."""
+    home = SITE / "index.html"
+    html = home.read_text()
+    start, end = "<!-- breeds:start -->", "<!-- breeds:end -->"
+    if start not in html or end not in html:
+        print("home page markers missing, skipped")
+        return
+    cards = "".join(f"""
+      <li><a href="/understand-your-dog/{b['slug']}/"><img src="/assets/breeds/{b['photo']}-480.jpg" width="480" height="480" alt="{b['photo_alt']}" loading="lazy" decoding="async"><em>{b['group']}</em><strong>{b['name']}</strong><span>{b['subheadline']}</span></a></li>""" for b in breeds)
+    before, rest = html.split(start, 1)
+    _, after = rest.split(end, 1)
+    home.write_text(before + start + cards + "\n      " + end + after)
+    print("updated home page with", len(breeds), "breed card(s)")
+
+
 def main():
     breeds = load_breeds()
+    home_cards(breeds)
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(directory(breeds))
     for b in breeds:
