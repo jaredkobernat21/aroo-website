@@ -865,3 +865,70 @@ main .price-side > section + section { margin-top: 0; }
 .res-links { margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; }
 .res-link--inline { margin-top: 0; padding-top: 0; }
 .res-desc a[href^="tel:"] { white-space: nowrap; }
+
+/* ---------- Understand Your Dog: breed directory + breed pages ---------- */
+.crumbs { max-width: 1080px; margin: 0 auto 28px; color: #5B6668; font-size: 14px; }
+.crumbs a { color: #5B6668; }
+.crumbs span[aria-hidden] { margin: 0 6px; }
+.breed-photo {
+  display: block;
+  width: min(340px, 72vw); height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #CFD6D7;
+}
+.breed-eyebrow { margin: 0 0 10px; color: #5B6668; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.breed-sub { margin: 14px auto 0; color: #1F2B2D; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; }
+.breed-hero .lede { max-width: 34em; }
+.breed-jump { display: inline-block; margin-top: 26px; color: #1F2B2D; font-weight: 600; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.price-card { scroll-margin-top: 20px; }
+
+.glance { margin: 10px 0 12px; }
+.glance div { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 10px 0; border-bottom: 1px solid #E3E9E9; }
+.glance dt { color: #5B6668; font-size: 15px; }
+.glance dd { margin: 0; color: #1F2B2D; font-size: 15px; font-weight: 600; text-align: right; }
+.glance-dots { display: inline-flex; gap: 4px; margin-right: 8px; vertical-align: 1px; }
+.glance-dots i { width: 8px; height: 8px; border-radius: 50%; background: #E3E9E9; }
+.glance-dots i.on { background: #1F2B2D; }
+.glance-dots i.half { background: linear-gradient(90deg, #1F2B2D 50%, #E3E9E9 50%); }
+.glance-note { color: #5B6668; font-size: 13px !important; line-height: 1.45; }
+.breed-intro { color: #3D4749; }
+.breed-feature {
+  margin: 8px 0 10px;
+  padding: 4px 0 4px 18px;
+  border-left: 4px solid #1F2B2D;
+  color: #1F2B2D;
+  font-size: clamp(19px, 2vw, 22px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.breed-closing { text-align: center; padding-bottom: clamp(24px, 3vw, 36px); }
+.breed-closing h2 { font-size: clamp(26px, 3.4vw, 38px); line-height: 1.15; }
+.breed-closing p { max-width: 32em; margin-left: auto; margin-right: auto; color: #3D4749; }
+.breed-sign { margin-top: 22px !important; color: #1F2B2D !important; }
+
+.breed-dir { max-width: 1160px; padding-top: 8px; }
+.breed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
+  justify-content: center;
+  gap: clamp(36px, 5vw, 56px) 32px;
+  margin: 0; padding: 0; list-style: none;
+}
+main .breed-grid li + li { margin-top: 0; }
+.breed-grid a { display: flex; flex-direction: column; align-items: center; text-align: center; color: #1F2B2D; text-decoration: none; }
+.breed-grid img {
+  width: min(300px, 78vw); height: auto; aspect-ratio: 1;
+  border-radius: 50%; object-fit: cover;
+  border: 1px solid #CFD6D7;
+  transition: transform .25s ease;
+}
+.breed-grid a:hover img, .breed-grid a:focus-visible img { transform: scale(1.03); }
+.breed-grid a:focus-visible { outline: 2px solid #15B5B0; outline-offset: 6px; border-radius: 16px; }
+.breed-grid strong { margin-top: 22px; font-size: 21px; }
+.breed-grid span { margin-top: 8px; max-width: 20em; color: #3D4749; font-size: 17px; line-height: 1.45; }
+.breed-dir-note { margin-top: clamp(48px, 6vw, 72px); color: #5B6668; font-size: 15px; text-align: center; }
