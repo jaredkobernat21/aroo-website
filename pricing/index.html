@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/pages.css?v=18">
+  <link rel="stylesheet" href="/assets/pages.css?v=19">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,10 +79,10 @@
 }
   </script>
 </head>
-<body>
-  <header class="page-hero">
+<body class="page-light">
+  <header class="page-hero page-hero--light">
     <nav class="page-nav" aria-label="Main">
-      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-white.png" width="1354" height="348" alt="aroo"></a>
+      <a href="/" aria-label="aroo home"><img src="/assets/brand/aroo-wordmark-teal.png" width="1354" height="348" alt="aroo"></a>
       <ul>
         <li><a href="/#services">Services</a></li>
         <li><a href="/pricing/" aria-current="page">Pricing</a></li>
@@ -97,83 +97,167 @@
     <span class="price-tag">Starting at $14.99</span>
   </header>
 
-  <main>
-    <section>
-      <h2>Typical weekly pricing by number of dogs</h2>
-      <ul>
-        <li><strong>1 dog:</strong> $14.99 a week</li>
-        <li><strong>2 dogs:</strong> $19.99 a week</li>
-        <li><strong>3 dogs:</strong> $24.99 a week</li>
-        <li><strong>4 or more dogs:</strong> we&rsquo;ll price it with you</li>
-      </ul>
-      <p>These are typical rates for weekly service. We also offer multi-dog discounts, and you&rsquo;ll get your exact price before any work begins, so there are no surprises. <a href="/#request">Get your exact price</a>.</p>
-    </section>
-    <section id="frequency">
-      <h2>Weekly, twice weekly, biweekly, or monthly?</h2>
-      <p>We offer four recurring schedules, plus one-time cleanups. The right one depends on your dogs and how much your yard gets used. We confirm the schedule and price with you before we start.</p>
-      <h3>Twice weekly</h3>
-      <p>A good fit for several dogs or large dogs, where waste builds up quickly between visits.</p>
-      <h3>Weekly</h3>
-      <p>Keeps waste from building up between visits, and it&rsquo;s the schedule our typical rates above are based on. See <a href="/guides/how-often-to-pick-up-dog-poop/">how often to pick up dog poop</a>.</p>
-      <h3>Biweekly</h3>
-      <p>Every other week. It can work for a single smaller dog or a yard that sees lighter use. Waste sits longer between visits, so there&rsquo;s more to pick up each time.</p>
-      <h3>Monthly</h3>
-      <p>A regular reset for lighter use, or for people who would otherwise book repeated one-time cleanups. Expect more buildup between visits than with weekly service.</p>
-      <p>Prices for twice-weekly, biweekly, and monthly service depend on your dogs and the schedule, and we&rsquo;ll quote them when you <a href="/#request">request service</a>.</p>
-    </section>
-    <section id="multiple-dogs">
-      <h2>Pricing for multiple-dog households</h2>
-      <p>Weekly rates step up as you add dogs: $14.99 for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs. We also offer multi-dog discounts. For 4 or more dogs, tell us how many and we&rsquo;ll price it with you before we start.</p>
-    </section>
-    <section id="one-time-vs-recurring">
-      <h2>One-time cleanup vs. recurring service</h2>
-      <p>A <a href="/one-time-cleanup/">one-time cleanup</a> is a single visit with no commitment, invoiced after the job with a photo of the finished yard. It fits spring thaw, a move, a home sale, or a party. Recurring service means the yard stays clean, you aren&rsquo;t facing a big cleanup again, and your first weekly scoop is free. You can start with a one-time cleanup and switch to a schedule afterward.</p>
-    </section>
-    <section id="winter">
-      <h2>Winter service</h2>
-      <p>We serve homes year-round, including winter. Snow, ice, or standing water can make some waste hard to reach, which may limit how complete a cleanup can be. Severe weather can shift a service day, and you&rsquo;re never charged for a visit we didn&rsquo;t make. Keeping up through winter also means nothing is waiting for you when the snow melts, see the <a href="/guides/spring-dog-poop-yard-cleanup/">spring cleanup guide</a>.</p>
-    </section>
-    <section>
-      <h2>What&rsquo;s included</h2>
-      <ul>
-        <li>Cleanup of dog waste in the areas we agree on</li>
-        <li>Your choice: bagged and left in your trash bin, or hauled away</li>
-        <li>No need to be home, and we never come inside</li>
-        <li>No charge for any visit we don&rsquo;t make, including weather delays</li>
-      </ul>
-    </section>
+  <main class="price-main">
+    <div class="price-layout">
+      <aside class="price-side">
+        <section class="price-card price-card--rates" id="weekly-pricing">
+          <h2>Weekly pricing</h2>
+          <ul class="rate-list">
+            <li><span>1 dog</span><strong>$14.99<small>/week</small></strong></li>
+            <li><span>2 dogs</span><strong>$19.99<small>/week</small></strong></li>
+            <li><span>3 dogs</span><strong>$24.99<small>/week</small></strong></li>
+            <li><span>4+ dogs</span><strong class="rate-ask">We&rsquo;ll price it with you</strong></li>
+          </ul>
+          <p>These are typical rates for weekly service. We also offer multi-dog discounts, and you&rsquo;ll get your exact price before any work begins, so there are no surprises.</p>
+          <a class="price-btn" href="/#request">Get your exact price</a>
+        </section>
+        <nav class="price-card price-card--toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ul>
+            <li><a href="#pricing-faqs">Pricing &amp; schedules</a></li>
+            <li><a href="#billing">Billing questions</a></li>
+            <li><a href="#cost">Cost questions</a></li>
+          </ul>
+        </nav>
+      </aside>
 
-    <section class="faq-list">
-      <h2>Billing questions</h2>
-      <h3>How do I pay?</h3>
-      <p>Weekly service is billed monthly by autopay. One-time cleanups are invoiced through Stripe, and you can also pay those by check or Venmo.</p>
-      <h3>Is there a contract?</h3>
-      <p>No. There are no contracts, and you can cancel anytime.</p>
-      <h3>How do I pause or cancel?</h3>
-      <p>Email <a href="mailto:hello@aroodog.com">hello@aroodog.com</a>.</p>
-      <h3>Do you price apartment communities and HOAs?</h3>
-      <p>Yes. Property pricing is custom. <a href="/commercial/">Request a property quote</a>.</p>
-    </section>
+      <div class="price-cards">
+        <section class="price-card" id="pricing-faqs">
+          <h2>Pricing &amp; schedules</h2>
+        <details class="pq" id="frequency">
+          <summary><h3>Weekly, twice weekly, biweekly, or monthly?</h3></summary>
+          <div class="pq-body">
+            <p>We offer four recurring schedules, plus one-time cleanups. The right one depends on your dogs and how much your yard gets used. We confirm the schedule and price with you before we start.</p>
+            <h4>Twice weekly</h4>
+            <p>A good fit for several dogs or large dogs, where waste builds up quickly between visits.</p>
+            <h4>Weekly</h4>
+            <p>Keeps waste from building up between visits, and it&rsquo;s the schedule our typical rates are based on. See <a href="/guides/how-often-to-pick-up-dog-poop/">how often to pick up dog poop</a>.</p>
+            <h4>Biweekly</h4>
+            <p>Every other week. It can work for a single smaller dog or a yard that sees lighter use. Waste sits longer between visits, so there&rsquo;s more to pick up each time.</p>
+            <h4>Monthly</h4>
+            <p>A regular reset for lighter use, or for people who would otherwise book repeated one-time cleanups. Expect more buildup between visits than with weekly service.</p>
+            <p>Prices for twice-weekly, biweekly, and monthly service depend on your dogs and the schedule, and we&rsquo;ll quote them when you <a href="/#request">request service</a>.</p>
+          </div>
+        </details>
+        <details class="pq" id="multiple-dogs">
+          <summary><h3>Pricing for multiple-dog households</h3></summary>
+          <div class="pq-body">
+            <p>Weekly rates step up as you add dogs: $14.99 for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs. We also offer multi-dog discounts. For 4 or more dogs, tell us how many and we&rsquo;ll price it with you before we start.</p>
+          </div>
+        </details>
+        <details class="pq" id="one-time-vs-recurring">
+          <summary><h3>One-time cleanup vs. recurring service</h3></summary>
+          <div class="pq-body">
+            <p>A <a href="/one-time-cleanup/">one-time cleanup</a> is a single visit with no commitment, invoiced after the job with a photo of the finished yard. It fits spring thaw, a move, a home sale, or a party. Recurring service means the yard stays clean, you aren&rsquo;t facing a big cleanup again, and your first weekly scoop is free. You can start with a one-time cleanup and switch to a schedule afterward.</p>
+          </div>
+        </details>
+        <details class="pq" id="winter">
+          <summary><h3>Winter service</h3></summary>
+          <div class="pq-body">
+            <p>We serve homes year-round, including winter. Snow, ice, or standing water can make some waste hard to reach, which may limit how complete a cleanup can be. Severe weather can shift a service day, and you&rsquo;re never charged for a visit we didn&rsquo;t make. Keeping up through winter also means nothing is waiting for you when the snow melts, see the <a href="/guides/spring-dog-poop-yard-cleanup/">spring cleanup guide</a>.</p>
+          </div>
+        </details>
+        <details class="pq" id="included">
+          <summary><h3>What&rsquo;s included</h3></summary>
+          <div class="pq-body">
+            <ul>
+              <li>Cleanup of dog waste in the areas we agree on</li>
+              <li>Your choice: bagged and left in your trash bin, or hauled away</li>
+              <li>No need to be home, and we never come inside</li>
+              <li>No charge for any visit we don&rsquo;t make, including weather delays</li>
+            </ul>
+          </div>
+        </details>
+        </section>
 
-    <section class="faq-list">
-      <h2>Cost questions</h2>
-      <h3>How much does dog poop pickup cost?</h3>
-      <p>For homes in Topeka and Lawrence, weekly service is typically $14.99 a week for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs, and your first weekly scoop is free. We offer multi-dog discounts, and you&rsquo;ll know your exact price before any work begins.</p>
-      <h3>How much does a pooper scooper service cost in Kansas?</h3>
-      <p>Prices vary by company, so we can only speak to ours. In Topeka, Lawrence, and nearby towns, weekly service from aroo is typically $14.99 a week for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs, with multi-dog discounts. You get your exact price before we start.</p>
-      <h3>Is hiring a pooper scooper worth it?</h3>
-      <p>It depends on how much you value your time. A service handles the scooping on a set schedule, you don&rsquo;t need to be home, and the yard stays clean for your dogs and family. The health reasons to stay on top of it are covered in our <a href="/guides/how-often-to-pick-up-dog-poop/">guide to picking up dog poop</a>, and our <a href="/#faq">main FAQ</a> explains how service works.</p>
-      <h3>Can I choose weekly, biweekly, or monthly service?</h3>
-      <p>Yes. We offer twice-weekly, weekly, biweekly, and monthly service, plus one-time cleanups. Tell us about your dogs and we&rsquo;ll confirm the schedule and price before we start.</p>
-      <h3>Do you work in winter?</h3>
-      <p>Yes, we serve year-round. Snow, ice, or standing water can make some waste hard to reach, which may limit how complete a cleanup can be, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
-      <h3>Is weekly service billed per visit?</h3>
-      <p>Yes. Weekly customers are billed monthly by autopay for the visits we completed. If we miss a visit, including for weather, you aren&rsquo;t charged for it.</p>
-      <h3>How is a one-time cleanup priced?</h3>
-      <p>By number of dogs. It&rsquo;s invoiced after the job with a photo of the finished yard. See <a href="/one-time-cleanup/">one-time cleanups</a>.</p>
-      <p>We serve <a href="/">Topeka</a>, <a href="/lawrence/">Lawrence</a>, and <a href="/service-area/">nearby towns</a>. More answers are on our <a href="/#faq">main FAQ</a>.</p>
-    </section>
+        <section class="price-card" id="billing">
+          <h2>Billing questions</h2>
+        <details class="pq">
+          <summary><h3>How do I pay?</h3></summary>
+          <div class="pq-body">
+            <p>Weekly service is billed monthly by autopay. One-time cleanups are invoiced through Stripe, and you can also pay those by check or Venmo.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Is there a contract?</h3></summary>
+          <div class="pq-body">
+            <p>No. There are no contracts, and you can cancel anytime.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>How do I pause or cancel?</h3></summary>
+          <div class="pq-body">
+            <p>Email <a href="mailto:hello@aroodog.com">hello@aroodog.com</a>.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Do you price apartment communities and HOAs?</h3></summary>
+          <div class="pq-body">
+            <p>Yes. Property pricing is custom. <a href="/commercial/">Request a property quote</a>.</p>
+          </div>
+        </details>
+        </section>
+
+        <section class="price-card" id="cost">
+          <h2>Cost questions</h2>
+        <details class="pq">
+          <summary><h3>How much does dog poop pickup cost?</h3></summary>
+          <div class="pq-body">
+            <p>For homes in Topeka and Lawrence, weekly service is typically $14.99 a week for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs, and your first weekly scoop is free. We offer multi-dog discounts, and you&rsquo;ll know your exact price before any work begins.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>How much does a pooper scooper service cost in Kansas?</h3></summary>
+          <div class="pq-body">
+            <p>Prices vary by company, so we can only speak to ours. In Topeka, Lawrence, and nearby towns, weekly service from aroo is typically $14.99 a week for 1 dog, $19.99 for 2 dogs, and $24.99 for 3 dogs, with multi-dog discounts. You get your exact price before we start.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Is hiring a pooper scooper worth it?</h3></summary>
+          <div class="pq-body">
+            <p>It depends on how much you value your time. A service handles the scooping on a set schedule, you don&rsquo;t need to be home, and the yard stays clean for your dogs and family. The health reasons to stay on top of it are covered in our <a href="/guides/how-often-to-pick-up-dog-poop/">guide to picking up dog poop</a>, and our <a href="/#faq">main FAQ</a> explains how service works.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Can I choose weekly, biweekly, or monthly service?</h3></summary>
+          <div class="pq-body">
+            <p>Yes. We offer twice-weekly, weekly, biweekly, and monthly service, plus one-time cleanups. Tell us about your dogs and we&rsquo;ll confirm the schedule and price before we start.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Do you work in winter?</h3></summary>
+          <div class="pq-body">
+            <p>Yes, we serve year-round. Snow, ice, or standing water can make some waste hard to reach, which may limit how complete a cleanup can be, and you&rsquo;re never charged for a visit we didn&rsquo;t make.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>Is weekly service billed per visit?</h3></summary>
+          <div class="pq-body">
+            <p>Yes. Weekly customers are billed monthly by autopay for the visits we completed. If we miss a visit, including for weather, you aren&rsquo;t charged for it.</p>
+          </div>
+        </details>
+        <details class="pq">
+          <summary><h3>How is a one-time cleanup priced?</h3></summary>
+          <div class="pq-body">
+            <p>By number of dogs. It&rsquo;s invoiced after the job with a photo of the finished yard. See <a href="/one-time-cleanup/">one-time cleanups</a>.</p>
+          </div>
+        </details>
+          <p class="price-note">We serve <a href="/">Topeka</a>, <a href="/lawrence/">Lawrence</a>, and <a href="/service-area/">nearby towns</a>. More answers are on our <a href="/#faq">main FAQ</a>.</p>
+        </section>
+      </div>
+    </div>
   </main>
+  <script>
+    // Open a question when the page is linked to it (e.g. /pricing/#winter).
+    (function () {
+      function openHash() {
+        var el = location.hash && document.getElementById(location.hash.slice(1));
+        if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      }
+      openHash();
+      window.addEventListener('hashchange', openHash);
+    })();
+  </script>
 
   <section class="cta cta--cyan" aria-labelledby="cta-title">
     <h2 id="cta-title">Get your exact price</h2>
