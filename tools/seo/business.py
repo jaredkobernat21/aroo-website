@@ -79,6 +79,7 @@ PAGES = {
     "one-time-cleanup/index.html": {"full_area_services": [BASE + "/one-time-cleanup/#service"]},
     "commercial/index.html": {"full_area_services": [BASE + "/commercial/#service"]},
     "pricing/index.html": {},
+    "about/index.html": {},
 }
 
 LD_RE = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
