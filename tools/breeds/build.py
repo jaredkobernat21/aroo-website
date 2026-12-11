@@ -16,7 +16,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=34"
+CSS = "/assets/pages.css?v=35"
 BASE = "https://aroodog.com"
 DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 

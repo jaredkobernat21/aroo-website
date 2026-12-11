@@ -1020,3 +1020,8 @@ main .breed-more li + li { margin-top: 0; }
 .swatch--husky-agouti { background: linear-gradient(160deg, #2E2D27 0 16%, #6E6656 26%, #34332C 36%, #8F846C 46%, #4A463B 52%, #F4F1EC 56%); }
 .swatch--husky-sable { background: linear-gradient(160deg, #3E2A1E 0 22%, #8B5E3C 40%, #B98457 56%, #F4F1EC 56%); }
 .swatch--husky-white { background: #F7F5F0; }
+.swatch--beagle-tri { background: linear-gradient(160deg, #1C1C1C 0 34%, #B8763E 34% 58%, #F4F1EC 58%); }
+.swatch--beagle-lemon { background: linear-gradient(160deg, #E8C77E 0 52%, #F7F4EE 52%); }
+.swatch--beagle-red { background: linear-gradient(160deg, #B5632F 0 52%, #F7F4EE 52%); }
+.swatch--beagle-tan { background: linear-gradient(160deg, #C9894C 0 52%, #F7F4EE 52%); }
+.swatch--beagle-choc { background: linear-gradient(160deg, #5A3A28 0 34%, #B8763E 34% 58%, #F4F1EC 58%); }
