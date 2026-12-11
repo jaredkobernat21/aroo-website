@@ -16,7 +16,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=32"
+CSS = "/assets/pages.css?v=34"
 BASE = "https://aroodog.com"
 DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 
@@ -153,6 +153,16 @@ def swatch_box(sw, label=""):
 '''
 
 
+def figure_box(fig):
+    # Optional labeled diagram: {"label", "svg" (inline SVG markup), "caption"}
+    lab = f'\n            <p class="sci-label">{fig["label"]}</p>' if fig.get("label") else ""
+    cap = f'\n            <figcaption>{fig["caption"]}</figcaption>' if fig.get("caption") else ""
+    return f'''          <figure class="term-box fig-box">{lab}
+            {fig["svg"]}{cap}
+          </figure>
+'''
+
+
 def compare_table(t):
     # Optional comparison table: {"label", "cols": [...], "rows": [[row label, ...], ...], "note", "link": (text, href)}
     head = "".join(f'<th scope="col">{c}</th>' for c in t["cols"])
@@ -277,6 +287,8 @@ def breed_page(b, breeds):
             h.append(science_box(s["science"]))
         if s.get("defs"):
             h.append(defs_box(s["defs"], s.get("defs_label", "")))
+        if s.get("figure"):
+            h.append(figure_box(s["figure"]))
         if s.get("swatches"):
             h.append(swatch_box(s["swatches"], s.get("swatches_label", "")))
         for t in s.get("tables", []):

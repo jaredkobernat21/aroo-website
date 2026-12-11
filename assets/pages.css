@@ -1009,3 +1009,14 @@ main .breed-more li + li { margin-top: 0; }
 .rate-list li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #E3E9E9; color: #1F2B2D; font-size: 17px; }
 .rate-list li:first-child { border-top: 0; }
 .rate-list strong { font-weight: 600; }
+
+/* Breed pages: diagrams and more coat swatches */
+.fig-box { margin-left: 0; margin-right: 0; }
+.fig-box svg { display: block; width: 100%; height: auto; max-width: 640px; margin: 4px auto 8px; }
+.fig-box figcaption { margin: 4px 0 12px; color: #5A6466; font-size: 15px; line-height: 1.5; }
+.swatch--husky-black { background: linear-gradient(160deg, #1C1C1C 0 56%, #F4F1EC 56%); }
+.swatch--husky-gray { background: linear-gradient(160deg, #858D92 0 56%, #F4F1EC 56%); }
+.swatch--husky-red { background: linear-gradient(160deg, #A65A32 0 56%, #F4F1EC 56%); }
+.swatch--husky-agouti { background: linear-gradient(160deg, #2E2D27 0 16%, #6E6656 26%, #34332C 36%, #8F846C 46%, #4A463B 52%, #F4F1EC 56%); }
+.swatch--husky-sable { background: linear-gradient(160deg, #3E2A1E 0 22%, #8B5E3C 40%, #B98457 56%, #F4F1EC 56%); }
+.swatch--husky-white { background: #F7F5F0; }
