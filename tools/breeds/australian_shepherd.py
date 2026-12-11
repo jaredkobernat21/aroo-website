@@ -40,8 +40,8 @@ BREED = {
     "intro": "Expressive, intelligent, and always interested in what&rsquo;s happening around them. The Australian Shepherd carries a working heritage shaped by movement, versatility, and partnership. Discover what drives their instincts, captures their attention, and gives their everyday life a sense of purpose.",
     "photo": "australian-shepherd",
     "photo_alt": "Blue merle Australian Shepherd puppy with blue eyes and copper markings, sitting on grass in front of a white house",
-    "title": "Understanding Your Australian Shepherd: Instincts, Behavior &amp; Care | aroo",
-    "meta_description": "Discover your Australian Shepherd&rsquo;s natural instincts, herding behaviors, intelligence, favorite activities, emotional needs, and ways to give them a fulfilling life.",
+    "title": "Understanding Your Australian Shepherd: Instincts, Behavior &amp; Care | Aroo",
+    "meta_description": "Discover your Australian Shepherd&rsquo;s herding instincts, intelligence, favorite activities, and emotional needs, plus ways to give them a fulfilling life.",
     "updated": "2026-12-11",
     "updated_label": "December 11, 2026",
     "glance": [

@@ -35,7 +35,7 @@ BREED = {
     "intro": "Athletic, expressive, and often remarkably determined. The American Pit Bull Terrier carries a heritage shaped by strength, agility, and persistence. Discover what drives their enthusiasm, fulfills their instincts, and strengthens their connection with you.",
     "photo": "american-pit-bull-terrier",
     "photo_alt": "Red-coated American Pit Bull Terrier with a white chest patch and a red collar, standing in a grassy field",
-    "title": "Understanding Your American Pit Bull Terrier | aroo",
+    "title": "Understanding Your American Pit Bull Terrier | Aroo",
     "meta_description": "Discover your American Pit Bull Terrier&rsquo;s natural instincts, behaviors, athletic abilities, emotional needs, and activities for a more fulfilling life.",
     "updated": "2026-12-10",
     "updated_label": "December 10, 2026",

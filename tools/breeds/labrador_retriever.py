@@ -18,7 +18,7 @@ BREED = {
     "intro": "Curious, enthusiastic, and always ready for the next adventure. The Labrador Retriever carries a working heritage shaped by water, exploration, and cooperation with people. Discover what drives their curiosity, fuels their enthusiasm, and makes life fulfilling.",
     "photo": "labrador-retriever",
     "photo_alt": "Yellow Labrador Retriever sitting outdoors, looking up with a wide open-mouthed smile",
-    "title": "Understanding Your Labrador Retriever: Instincts, Behavior &amp; Care | aroo",
+    "title": "Understanding Your Labrador Retriever: Instincts, Behavior &amp; Care | Aroo",
     "meta_description": "Discover your Labrador Retriever&rsquo;s natural instincts, behaviors, food motivation, favorite activities, and physical, mental, and emotional needs.",
     "updated": "2026-12-10",
     "updated_label": "December 10, 2026",

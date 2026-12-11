@@ -48,7 +48,7 @@ BREED = {
     "intro": "Curious, expressive, and always interested in what lies beyond the next scent. The Beagle carries generations of working heritage shaped by discovery, persistence, and companionship. Explore the instincts behind their curiosity and discover how to give them a life full of meaningful experiences.",
     "photo": "beagle",
     "photo_alt": "Tan and white Beagle with long floppy ears, looking up happily while sitting on green grass in a harness",
-    "title": "Understanding Your Beagle: Instincts, Behavior &amp; Care | aroo",
+    "title": "Understanding Your Beagle: Instincts, Behavior &amp; Care | Aroo",
     "meta_description": "Discover your Beagle&rsquo;s natural scenting instincts, curious personality, vocal behaviors, favorite activities, and ways to give them a fulfilling life.",
     "updated": "2026-12-11",
     "updated_label": "December 11, 2026",

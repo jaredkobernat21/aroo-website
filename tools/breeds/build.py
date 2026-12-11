@@ -52,7 +52,7 @@ def head(title, desc, url, image, ld):
   <meta name="description" content="{desc}">
   <link rel="canonical" href="{url}">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="aroo dog poop cleanup">
+  <meta property="og:site_name" content="Aroo Dog Poop Cleanup">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{url}">
@@ -90,7 +90,7 @@ NAV = """    <nav class="page-nav" aria-label="Main">
 
 FOOTER = """  <footer class="site-footer">
     <div class="inner">
-      <span>&copy; 2026 aroo dog poop cleanup &middot; Operated by ROQ Innovation LLC</span>
+      <span>&copy; 2026 Aroo Dog Poop Cleanup &middot; Operated by ROQ Innovation LLC</span>
       <span class="footer-links"><a href="/topeka/">Topeka</a> <a href="/lawrence/">Lawrence</a> <a href="/emporia/">Emporia</a> <a href="/service-area/">Service area</a> <a href="/how-it-works/">How it works</a> <a href="/one-time-cleanup/">One-time cleanup</a> <a href="/pricing/">Pricing</a> <a href="/commercial/">Commercial</a> <a href="/community/">Community</a> <a href="/guides/">Guides</a> <a href="/understand-your-dog/"{cur}>Understand your dog</a> <a href="/dogs/">Our dogs</a> <a href="/terms/">Terms of Service</a> <a href="/privacy/">Privacy Policy</a></span>
     </div>
   </footer>
@@ -229,7 +229,7 @@ def breed_page(b, breeds):
                 "dateModified": b["updated"],
                 "mainEntityOfPage": url,
                 "about": {"@type": "Thing", "name": f"{b['name']} (dog breed)"},
-                "author": {"@type": "Organization", "name": "aroo dog poop cleanup", "url": BASE + "/"},
+                "author": {"@type": "Organization", "name": "Aroo Dog Poop Cleanup", "url": BASE + "/"},
                 "publisher": {"@id": BASE + "/#business"},
             },
             {
@@ -335,7 +335,7 @@ def breed_page(b, breeds):
 
 def directory(breeds):
     url = f"{BASE}/understand-your-dog/"
-    title = "Understand Your Dog: Breed Instincts, Behavior &amp; Needs | aroo"
+    title = "Understand Your Dog: Breed Instincts, Behavior &amp; Needs | Aroo"
     desc = "Breed-by-breed guides to your dog&rsquo;s natural instincts, behavior, favorite activities, and physical, mental, and emotional needs, from aroo."
     ld = {
         "@context": "https://schema.org",

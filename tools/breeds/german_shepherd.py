@@ -16,7 +16,7 @@ BREED = {
     "intro": "Observant, devoted, and remarkably versatile. The German Shepherd carries generations of working heritage shaped by cooperation, awareness, and purposeful activity. Discover what drives their instincts, builds their confidence, and strengthens their connection with you.",
     "photo": "german-shepherd",
     "photo_alt": "Black and tan German Shepherd puppy with upright ears and a red collar, sitting in front of a wooden fence",
-    "title": "Understanding Your German Shepherd: Instincts, Behavior &amp; Care | aroo",
+    "title": "Understanding Your German Shepherd: Instincts, Behavior &amp; Care | Aroo",
     "meta_description": "Discover your German Shepherd&rsquo;s natural instincts, protective tendencies, behaviors, favorite activities, and physical, mental, and emotional needs.",
     "updated": "2026-12-10",
     "updated_label": "December 10, 2026",

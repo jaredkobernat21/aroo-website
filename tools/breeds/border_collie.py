@@ -11,8 +11,8 @@ BREED = {
     "intro": "Intensely focused, remarkably responsive, and naturally driven to work. The Border Collie was developed to manage movement, solve problems, and work alongside people. Understanding these tendencies can help you give your dog a more fulfilling life.",
     "photo": "border-collie",
     "photo_alt": "Black and white Border Collie looking up with its mouth open and ears up",
-    "title": "Understanding Your Border Collie: Instincts, Behavior &amp; Care | aroo",
-    "meta_description": "Discover your Border Collie&rsquo;s natural instincts, behaviors, favorite activities, and physical, mental, and emotional needs with aroo&rsquo;s complete breed guide.",
+    "title": "Understanding Your Border Collie: Instincts, Behavior &amp; Care | Aroo",
+    "meta_description": "Discover your Border Collie&rsquo;s natural instincts, behaviors, favorite activities, and physical, mental, and emotional needs in aroo&rsquo;s breed guide.",
     "updated": "2026-12-10",
     "updated_label": "December 10, 2026",
     # (label, value, level out of 4 or None). Levels are a plain-language summary, not measured scores.

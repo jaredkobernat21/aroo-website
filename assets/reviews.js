@@ -273,13 +273,17 @@
     if (gbp) gbpCard(gbp, data);
 
     var list = (data && data.reviews) || [];
-    if (!list.length) {
+    var track = viewport.querySelector('.rv-track');
+    // Pages ship with the featured reviews already in the HTML (tools/seo/static_reviews.py).
+    // Keep those if the live list can't load.
+    var hasStatic = !!track.querySelector('.rv-gcard, .rv-card');
+    if (!list.length && !hasStatic) {
       viewport.outerHTML = '<p class="rv-empty">Had a great experience? <a href="' + esc(writeUrl) + '" target="_blank" rel="noopener">Leave us a Google review</a>.</p>';
       return;
     }
     var rowMode = root.classList.contains('rv--cards');
     var grid = rowMode || root.classList.contains('rv--grid');
-    viewport.querySelector('.rv-track').innerHTML = list.map(rowMode ? rowCard : grid ? gridCard : card).join('');
+    if (list.length) track.innerHTML = list.map(rowMode ? rowCard : grid ? gridCard : card).join('');
     viewport.querySelectorAll('.rv-more').forEach(function (b) {
       b.addEventListener('click', function () {
         var open = b.getAttribute('aria-expanded') !== 'true';

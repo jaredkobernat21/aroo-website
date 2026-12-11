@@ -11,7 +11,7 @@ BREED = {
     "intro": "Enthusiastic, affectionate, and naturally inclined to retrieve. Beneath the Golden Retriever&rsquo;s warm personality is the heritage of an athletic working dog. Discover the instincts, abilities, and emotional needs that shape their everyday lives.",
     "photo": "golden-retriever",
     "photo_alt": "Golden Retriever puppy with a red collar looking to the side with its tongue out",
-    "title": "Understanding Your Golden Retriever: Instincts, Behavior &amp; Care | aroo",
+    "title": "Understanding Your Golden Retriever: Instincts, Behavior &amp; Care | Aroo",
     "meta_description": "Discover your Golden Retriever&rsquo;s natural instincts, behaviors, favorite activities, emotional needs, and ways to give them a happier, more fulfilling life.",
     "updated": "2026-12-10",
     "updated_label": "December 10, 2026",

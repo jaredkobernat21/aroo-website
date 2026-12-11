@@ -70,7 +70,7 @@ BREED = {
     "intro": "Curious, expressive, and naturally drawn to exploration. The Siberian Husky carries generations of working heritage shaped by endurance, cooperation, and life in demanding environments. Discover what drives their adventurous spirit, inspires their independence, and makes their everyday life fulfilling.",
     "photo": "siberian-husky",
     "photo_alt": "Black and white Siberian Husky puppy with blue eyes and upright ears, lying on a wood floor",
-    "title": "Understanding Your Siberian Husky: Instincts, Behavior &amp; Care | aroo",
+    "title": "Understanding Your Siberian Husky: Instincts, Behavior &amp; Care | Aroo",
     "meta_description": "Discover your Siberian Husky&rsquo;s natural instincts, adventurous personality, vocal behaviors, favorite activities, and physical, mental, and emotional needs.",
     "updated": "2026-12-11",
     "updated_label": "December 11, 2026",
