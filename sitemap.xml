@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aroodog.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://aroodog.com/topeka/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/lawrence/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/emporia/</loc>
@@ -14,11 +18,11 @@
   </url>
   <url>
     <loc>https://aroodog.com/pricing/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/commercial/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/community/</loc>
@@ -38,11 +42,11 @@
   </url>
   <url>
     <loc>https://aroodog.com/service-area/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/one-time-cleanup/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://aroodog.com/how-it-works/</loc>
