@@ -328,7 +328,8 @@ def directory(breeds):
     for i, b in enumerate(breeds):
         img = f"/assets/breeds/{b['photo']}"
         lazy = "" if i < 3 else ' loading="lazy"'
-        h.append(f"""      <li>
+        aliases = ", ".join([b["name"]] + b.get("aliases", []))
+        h.append(f"""      <li data-names="{aliases}">
         <a href="/understand-your-dog/{b['slug']}/">
           <img src="{img}-480.jpg" srcset="{img}-480.jpg 480w, {img}-960.jpg 960w" sizes="(max-width: 640px) 78vw, 300px" width="480" height="480" alt="{b['photo_alt']}"{lazy}>
           <em>{b['group']}</em>
