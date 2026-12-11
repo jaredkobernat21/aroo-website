@@ -953,3 +953,25 @@ main .breed-more li + li { margin-top: 0; }
 .term-list div:first-child { border-top: 0; padding-top: 4px; }
 .term-list dt { color: #1F2B2D; font-weight: 600; font-size: 18px; }
 .term-list dd { margin: 2px 0 0; color: #3D4749; font-size: 16px; line-height: 1.5; }
+
+/* Breed pages: coat swatches and comparison tables */
+.swatch-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.swatch-list li { display: flex; gap: 14px; align-items: flex-start; padding: 4px 0 10px; }
+.swatch-list strong { display: block; color: #1F2B2D; font-size: 18px; font-weight: 600; }
+.swatch-list p { margin: 2px 0 0; color: #3D4749; font-size: 16px; line-height: 1.5; }
+.swatch { flex: none; width: 56px; height: 56px; border-radius: 50%; border: 1px solid #D5DCDC; }
+.swatch--blue-merle { background: radial-gradient(circle at 30% 32%, #24282C 0 13%, transparent 14%), radial-gradient(circle at 70% 58%, #2B3034 0 17%, transparent 18%), radial-gradient(circle at 40% 78%, #3A4045 0 9%, transparent 10%), radial-gradient(circle at 72% 24%, #5C656C 0 8%, transparent 9%), #A9B3BA; }
+.swatch--red-merle { background: radial-gradient(circle at 30% 32%, #7A3E22 0 13%, transparent 14%), radial-gradient(circle at 70% 58%, #84452A 0 17%, transparent 18%), radial-gradient(circle at 40% 78%, #96573A 0 9%, transparent 10%), radial-gradient(circle at 72% 24%, #A8694A 0 8%, transparent 9%), #DDBDA6; }
+.swatch--black { background: linear-gradient(160deg, #1C1C1C 0 58%, #B5713A 58% 72%, #F4F1EC 72%); }
+.swatch--red { background: linear-gradient(160deg, #8A4A2A 0 58%, #CC8E55 58% 72%, #F4F1EC 72%); }
+.cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cmp-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.cmp-table th, .cmp-table td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-top: 1px solid #E3E9E9; color: #3D4749; }
+.cmp-table thead th { border-top: 0; color: #1F2B2D; font-weight: 600; font-size: 15px; }
+.cmp-table tbody th { color: #1F2B2D; font-weight: 600; min-width: 96px; }
+.cmp-note { margin: 10px 0 4px; color: #5A6466; font-size: 15px; }
+.cmp-link { margin: 6px 0 12px; }
+.page-light .cmp-link a { color: #1F2B2D; font-weight: 600; }
+@media (max-width: 640px) { .cmp-table { font-size: 14px; } .cmp-table th, .cmp-table td { padding-right: 8px; } }
+.cmp-table { table-layout: fixed; }
+.cmp-table thead th:first-child, .cmp-table tbody th { width: 30%; }

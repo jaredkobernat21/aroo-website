@@ -16,7 +16,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 SITE = HERE.parent.parent
 OUT = SITE / "understand-your-dog"
-CSS = "/assets/pages.css?v=31"
+CSS = "/assets/pages.css?v=32"
 BASE = "https://aroodog.com"
 DISCLAIMER = "Breed characteristics describe general tendencies, not guaranteed individual behaviors. This guide is for educational purposes and does not replace individualized veterinary or professional behavioral advice."
 
@@ -140,6 +140,40 @@ def defs_box(defs, label=""):
 '''
 
 
+def swatch_box(sw, label=""):
+    # Optional visual list of coat colors: [(css_key, name, description), ...]
+    rows = "".join(
+        f'\n              <li><span class="swatch swatch--{k}" aria-hidden="true"></span><div><strong>{n}</strong><p>{d}</p></div></li>'
+        for k, n, d in sw)
+    lab = f'\n            <p class="sci-label">{label}</p>' if label else ""
+    return f'''          <div class="term-box swatch-box">{lab}
+            <ul class="swatch-list">{rows}
+            </ul>
+          </div>
+'''
+
+
+def compare_table(t):
+    # Optional comparison table: {"label", "cols": [...], "rows": [[row label, ...], ...], "note", "link": (text, href)}
+    head = "".join(f'<th scope="col">{c}</th>' for c in t["cols"])
+    body = "".join(
+        "\n                <tr><th scope=\"row\">" + r[0] + "</th>" + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>"
+        for r in t["rows"])
+    lab = f'\n            <p class="sci-label">{t["label"]}</p>' if t.get("label") else ""
+    note = f'\n            <p class="cmp-note">{t["note"]}</p>' if t.get("note") else ""
+    link = f'\n            <p class="cmp-link"><a href="{t["link"][1]}">{t["link"][0]} &rarr;</a></p>' if t.get("link") else ""
+    return f'''          <div class="term-box cmp-box">{lab}
+            <div class="cmp-scroll">
+              <table class="cmp-table">
+                <thead><tr>{head}</tr></thead>
+                <tbody>{body}
+                </tbody>
+              </table>
+            </div>{note}{link}
+          </div>
+'''
+
+
 def science_box(sc):
     # Optional research callout on a section: {"label", "body" (HTML), "refs": [(label, url), ...]}
     refs = "".join(f'\n              <li><a href="{u}" rel="noopener">{l}</a></li>' for l, u in sc.get("refs", []))
@@ -243,6 +277,10 @@ def breed_page(b, breeds):
             h.append(science_box(s["science"]))
         if s.get("defs"):
             h.append(defs_box(s["defs"], s.get("defs_label", "")))
+        if s.get("swatches"):
+            h.append(swatch_box(s["swatches"], s.get("swatches_label", "")))
+        for t in s.get("tables", []):
+            h.append(compare_table(t))
         if s.get("feature"):
             h.append(f'          <p class="breed-feature">{s["feature"]}</p>\n')
         for it in s["items"]:
