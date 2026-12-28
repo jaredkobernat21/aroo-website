@@ -32,11 +32,11 @@ ALL_AREAS = [city(t) for t in TOWNS]
 BUSINESS = {
     "@type": "LocalBusiness",
     "@id": BIZ_ID,
-    "name": "Aroo Dog Poop Cleanup",
-    "alternateName": ["aroo.", "aroo", "aroodog", "aroo. dog waste removal", "aroo dog waste removal"],
+    "name": "Aroo Pet Waste Removal",
+    "alternateName": ["Aroo Dog Poop Cleanup", "aroo.", "aroo", "aroodog", "aroo. dog waste removal", "aroo dog waste removal"],
     "url": BASE + "/",
     "description": (
-        "Aroo Dog Poop Cleanup is a locally owned pet waste removal and pooper scooper service "
+        "Aroo Pet Waste Removal is a locally owned pet waste removal and pooper scooper service "
         "based in Topeka, Kansas. Weekly, twice-weekly, biweekly, monthly, and one-time dog poop "
         "cleanup for homes, plus commercial service for apartment communities and HOAs, in Topeka, "
         "Lawrence, Manhattan, Emporia, and nearby towns."
