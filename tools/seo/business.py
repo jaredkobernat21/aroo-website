@@ -17,7 +17,8 @@ BIZ_ID = BASE + "/#business"
 
 # Towns we serve, in display order. Commercial service covers the same towns.
 TOWNS = [
-    "Topeka", "Lawrence", "Manhattan", "Emporia",
+    "Topeka", "Lawrence", "Manhattan", "Wamego", "Emporia",
+    "Ottawa", "Tonganoxie", "De Soto",
     "Silver Lake", "Rossville", "St. Marys", "Auburn", "Maple Hill",
     "Wakarusa", "Tecumseh", "Perry", "Meriden", "Hoyt",
 ]
@@ -39,7 +40,7 @@ BUSINESS = {
         "Aroo Pet Waste Removal is a locally owned pet waste removal and pooper scooper service "
         "based in Topeka, Kansas. Weekly, twice-weekly, biweekly, monthly, and one-time dog poop "
         "cleanup for homes, plus commercial service for apartment communities and HOAs, in Topeka, "
-        "Lawrence, Manhattan, Emporia, and nearby towns."
+        "Lawrence, Manhattan, Wamego, Emporia, Ottawa, Tonganoxie, De Soto, and nearby towns."
     ),
     "logo": BASE + "/assets/brand/aroo-cyan-512.png",
     "image": BASE + "/assets/brand/aroo-og-cyan.png",

@@ -53,7 +53,7 @@ def row_card(author, text, star, g, photo_map):
         avatar = '<span class="rv-avatar"><img src="%s" alt="" referrerpolicy="no-referrer" loading="lazy" width="44" height="44"></span>' % esc(photo)
     else:
         avatar = '<span class="rv-avatar" aria-hidden="true" style="background:#15B5B0">%s</span>' % esc(author[0].upper())
-    stars = '<span class="rv-stars" aria-label="5 out of 5 stars">' + star * 5 + "</span>"
+    stars = '<span class="rv-stars" role="img" aria-label="5 out of 5 stars">' + star * 5 + "</span>"
     return ('<figure class="rv-gcard rv-rcard">' + g +
             "<blockquote>" + stars + " " + esc(text) + "</blockquote>" +
             '<button type="button" class="rv-more" aria-expanded="false" hidden>Read more</button>' +
