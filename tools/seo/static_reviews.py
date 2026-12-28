@@ -16,7 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "supabase/functions/aroo-google-reviews/index.ts"
 JS = ROOT / "assets/reviews.js"
-PAGES = ["index.html", "topeka/index.html", "emporia/index.html", "community/index.html"]
+PAGES = ["index.html", "topeka/index.html", "emporia/index.html", "community/index.html",
+         "manhattan/index.html", "wamego/index.html", "ottawa/index.html", "tonganoxie/index.html", "de-soto/index.html"]
 START, END = "<!-- reviews:start -->", "<!-- reviews:end -->"
 
 
