@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "supabase/functions/aroo-google-reviews/index.ts"
 JS = ROOT / "assets/reviews.js"
 PAGES = ["index.html", "topeka/index.html", "lawrence/index.html", "emporia/index.html", "community/index.html",
-         "manhattan/index.html", "wamego/index.html", "ottawa/index.html", "tonganoxie/index.html", "de-soto/index.html", "lebo/index.html"]
+         "manhattan/index.html", "wamego/index.html", "ottawa/index.html", "tonganoxie/index.html", "de-soto/index.html", "lebo/index.html",
+         "baldwin-city/index.html", "eudora/index.html", "st-george/index.html"]
 START, END = "<!-- reviews:start -->", "<!-- reviews:end -->"
 
 
